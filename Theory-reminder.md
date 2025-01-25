@@ -1,0 +1,10 @@
+# Here's a bit of theory
+
+Analog filters are characterized by their transfer function, which defines the ratio of the filter output signal to the filter input, in the Laplace domain where time is replaced by a variable named p or s. In this blog, I will use indifferently p and s.
+It is possible to move from the time domain to the Laplace domain by means of the transform of the same name, and vice versa (from the Laplace domain to the time domain) by means of the inverse...Laplace transform. 
+
+I won't elaborate on this aspect, as it is widely presented in the scientific literature and on the web too.
+
+An analog filter can be modeled by components assembled together in a certain order, or by lines of code in Python, Matlab, etc.
+
+
