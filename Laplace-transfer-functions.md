@@ -3,6 +3,7 @@ The transfer functions are presented with the filter parameters: time constants 
 In some cases, the transfer functions will use components such as R, L, C that form the filter.
 
 ## 1st order filters
+For RC filter, the time constant $$\tau = R \cdot C$$
 ### Low pass
 
 $$H(s) = \frac{1}{1 + \tau \cdot s}$$
@@ -20,10 +21,10 @@ $$H(s) = \frac{\tau^2 \cdot s^2}{\tau^2 \cdot s^2 + 2 \cdot z \cdot  \tau \cdot 
 ## 3rd order filters
 For 3rd-order filters, we use the weighting coefficients of s, $$s^2$$ and $$s^3$$ in both numerator and denominator.
 
-
-
 $$H(s) = \frac{a_3 \cdot s^3 + a_2 \cdot s^2 + a_1 \cdot s}{b_3 \cdot s^3 + b_2 \cdot s^2 + b_1 \cdot s}$$
 
+## Lead-lag filters
+$$H(s) = \frac{1 + \tau_1 \cdot s}{1 + \tau_2 \cdot s}$$
 
 
  
