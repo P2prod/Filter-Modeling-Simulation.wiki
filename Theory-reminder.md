@@ -12,7 +12,7 @@ An analog filter can be modeled by components assembled together in a certain or
 
 ![RLC series circuit](https://github.com/user-attachments/assets/a25969e6-e8b2-4cc6-b857-9f6a084528eb)
 
-Below is the Open Modelica code for the 2nd-order low-pass filter with its characteristic constants z (damping coefficient) and $$\tau$$`` (time constant):
+Below is the Open Modelica code for the 2nd-order low-pass filter with its characteristic constants z (damping coefficient) and $$\tau$$ (time constant):
 ```modelica
 model SecondOrderLoPassFilter
   parameter Real K=1.0;
