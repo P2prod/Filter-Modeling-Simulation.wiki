@@ -29,3 +29,6 @@ equation
   y = x1;
 end SecondOrderLoPassFilter;
 ```
+Below is the simulation result for a unit step atthe input (Heaviside):
+
+![2nd order filter with Open Modelica](https://github.com/user-attachments/assets/824e2f36-4a95-437e-8427-223edcd2b7a5)
