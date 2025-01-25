@@ -44,4 +44,12 @@ $$H(s) = \frac{\tau \cdot s}{1 + \tau \cdot s}$$ gives $$\tau \cdot y'(t) + y(t)
 
 ### 2nd order filters
 
+**Low pass**
+
+$$H(s) = \frac{1}{\tau^2 \cdot s^2 + 2 \cdot z \cdot  \tau.s + 1}$$
+
+**High pass**
+
+$$H(s) = \frac{\tau^2 \cdot s^2}{\tau^2 \cdot s^2 + 2 \cdot z \cdot  \tau \cdot s + 1}$$
+
 ### 3rd prder filters
