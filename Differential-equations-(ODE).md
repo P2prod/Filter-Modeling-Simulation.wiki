@@ -40,7 +40,7 @@ $$H(s) = \frac{1}{1 + \tau \cdot s}$$ gives $$\tau \cdot y'(t) + y(t) = u(t) $$
 
 **High pass**
 
-$$H(s) = \frac{\tau \cdot s}{1 + \tau \cdot s}$$ gives $$\tau \cdot y'(t) + y(t) = \tau \cdot u(t) $$
+$$H(s) = \frac{\tau \cdot s}{1 + \tau \cdot s}$$ gives $$\tau \cdot y'(t) + y(t) = \tau \cdot u'(t) $$
 
 ### 2nd order filters
 
