@@ -1,0 +1,24 @@
+# Analogue Filters Modeling and Simulation
+## Purpose
+
+Analog filters such as low-pass, high-pass, etc. can be modeled and simulated using a variety of techniques and tools. This blog reviews some of these techniques.
+
+## Contents
+
+1. Theory reminder
+2. Laplace transfer functions
+3. Differential equations (ODE)
+4. State Space Modeling (SSM)
+5. Recurrence equations approach
+ 
+## Examples are given with the following software tools :
+
+* EXCEL
+* MATHCAD
+* MATLAB/ SIMULINK
+* PYTHON
+* MATHEMATICA
+* MAPLE
+* LTSPICE
+* OPENMODELICA
+
