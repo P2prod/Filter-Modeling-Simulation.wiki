@@ -5,22 +5,24 @@ In some cases, the transfer functions will use components such as R, L, C that f
 ## 1st order filters
 ### Low pass
 
-$$H(s) = \frac{1}{1 + \tau.s}$$
+$$H(s) = \frac{1}{1 + \tau \cdot s}$$
 
 ### High pass
-$$H(s) = \frac{\tau.s}{1 + \tau.s}$$
+$$H(s) = \frac{\tau \cdot s}{1 + \tau \cdot s}$$
 
 ## 2nd order filters
 ### Low pass
-$$H(s) = \frac{1}{\tau^2.s^2 + 2.z. \tau.s + 1}$$
+$$H(s) = \frac{1}{\tau^2 \cdot s^2 + 2 \cdot z \cdot  \tau.s + 1}$$
 
 ### High pass
-$$H(s) = \frac{\tau^2.s^2}{\tau^2.s^2 + 2.z. \tau.s + 1}$$
+$$H(s) = \frac{\tau^2 \cdot s^2}{\tau^2 \cdot s^2 + 2 \cdot z \cdot  \tau \cdot s + 1}$$
 
 ## 3rd order filters
-### Low pass
+For 3rd-order filters, we use the weighting coefficients of s, $$s^2$$ and $$s^3$$ in both numerator and denominator.
 
-### High pass
+
+
+$$H(s) = \frac{a_3 \cdot s^3 + a_2 \cdot s^2 + a_1 \cdot s}{b_3 \cdot s^3 + b_2 \cdot s^2 + b_1 \cdot s}$$
 
 
 
