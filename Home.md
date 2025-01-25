@@ -9,7 +9,7 @@ Analog filters such as low-pass, high-pass, etc. can be modeled and simulated us
 2. [Laplace transfer functions](https://github.com/P2prod/Filter-Modelisation-Simulation/wiki/Laplace-transfer-functions)
 3. [Differential equations (ODE)](https://github.com/P2prod/Filter-Modelisation-Simulation/wiki/Differential-equations-(ODE))
 4. [State Space Modeling (SSM)](https://github.com/P2prod/Filter-Modelisation-Simulation/wiki/State-Space-Modeling-(SSM))
-5. Recurrence equations approach
+5. [Recurrence equations approach](https://github.com/P2prod/Filter-Modelisation-Simulation/wiki/Recurrence-equations-approach)
  
 ## Examples are given with the following software tools :
 
