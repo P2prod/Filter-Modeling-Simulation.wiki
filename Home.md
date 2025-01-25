@@ -5,7 +5,7 @@ Analog filters such as low-pass, high-pass, etc. can be modeled and simulated us
 
 ## Contents
 
-1. Theory reminder
+1. [Theory reminder](https://github.com/P2prod/Filter-Modelisation-Simulation/wiki/Theory-reminder)
 2. Laplace transfer functions
 3. Differential equations (ODE)
 4. State Space Modeling (SSM)
