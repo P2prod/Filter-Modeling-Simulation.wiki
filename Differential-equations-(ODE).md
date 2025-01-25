@@ -31,3 +31,10 @@ The Laplace transform applied to this ODE gives:
 Therefore, the transfer function is:
 
 $$H(s) = \frac{1}{as + b}$$
+
+## ODE applied to the filters
+### 1st order filters
+
+### 2nd order filters
+
+### 3rd prder filters
