@@ -33,6 +33,7 @@ Therefore, the transfer function is:
 $$H(s) = \frac{1}{as + b}$$
 
 ## ODE applied to the filters
+By applying the same principle to the following filters, we can write the corresponding ODEs.
 ### 1st order filters
 **Low pass**
 
@@ -60,4 +61,6 @@ $$H(s) = \frac{\tau^2 \cdot s^2}{\tau^2 \cdot s^2 + 2 \cdot z \cdot  \tau \cdot 
 
 ***
 
-### 3rd prder filters
+### 3rd order filters
+
+### Lead-lag filters
