@@ -17,7 +17,7 @@ The Laplace transform applied to this ODE gives:
 
 3. Let's apply the Laplace transform with zero initial conditions (y(0) = 0):
    $$a(sY(s) - y(0)) + bY(s) = U(s)$$
-   $$asY(s) + bY(s) = U(s)$$  (car y(0) = 0)
+   $$asY(s) + bY(s) = U(s)$$  (because y(0) = 0)
 
 4. Let's factor Y(s):
    $$(as + b)Y(s) = U(s)$$
