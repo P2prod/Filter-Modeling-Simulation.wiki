@@ -8,7 +8,7 @@ I won't elaborate on this aspect, as it is widely presented in the scientific li
 
 ![Laplace vs Time domain](https://github.com/user-attachments/assets/04109448-b9f9-4c88-84cb-95d88552b4c9)
 
-In the frequency domain (Laplace), the filter equation is easy to solve because we get : $$Y(s) = U(s) \cdot H(s)$$ whereas in the time domain, the equation is complicated to solve because multiplication becomes convolution: $$ y(t) = u(t)$$ * $$h(t) $$
+In the frequency domain (Laplace), the filter equation is easy to solve because we get : $$Y(s) = U(s) \cdot H(s)$$ whereas in the time domain, the equation is complicated to solve because multiplication becomes convolution: $$y(t) = u(t)$$ * $$h(t) $$
 
 An analog filter can be modeled by components assembled together in a certain order, or by lines of code in Python, Matlab, etc.
 
