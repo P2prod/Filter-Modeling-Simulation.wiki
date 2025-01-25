@@ -38,18 +38,26 @@ $$H(s) = \frac{1}{as + b}$$
 
 $$H(s) = \frac{1}{1 + \tau \cdot s}$$ gives $$\tau \cdot y'(t) + y(t) = u(t) $$
 
+***
+
 **High pass**
 
 $$H(s) = \frac{\tau \cdot s}{1 + \tau \cdot s}$$ gives $$\tau \cdot y'(t) + y(t) = \tau \cdot u'(t) $$
+
+***
 
 ### 2nd order filters
 
 **Low pass**
 
-$$H(s) = \frac{1}{\tau^2 \cdot s^2 + 2 \cdot z \cdot  \tau.s + 1}$$
+$$H(s) = \frac{1}{\tau^2 \cdot s^2 + 2 \cdot z \cdot  \tau \cdot s + 1}$$ gives $$\tau^2 \cdot y"(t) + 2 \cdot z \cdot  \tau \cdot y'(t) + y(t) = u(t) $$
+
+***
 
 **High pass**
 
-$$H(s) = \frac{\tau^2 \cdot s^2}{\tau^2 \cdot s^2 + 2 \cdot z \cdot  \tau \cdot s + 1}$$
+$$H(s) = \frac{\tau^2 \cdot s^2}{\tau^2 \cdot s^2 + 2 \cdot z \cdot  \tau \cdot s + 1}$$ gives $$\tau^2 \cdot y"(t) + 2 \cdot z \cdot  \tau \cdot y'(t) + y(t) = \tau^2 \cdot u"(t)  $$
+
+***
 
 ### 3rd prder filters
