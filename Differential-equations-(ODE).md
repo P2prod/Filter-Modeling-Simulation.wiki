@@ -3,3 +3,31 @@
 Because an ODE (ordinary differential equation) is the same thing than a transfer function.
 Laplace, a french mathematician, developed an ingenious method for easily “solving” ODEs using the transform named after him.
 This was in 1812.
+
+## Principle
+
+Let be an ODE of order 1 of the kind $$a \cdot y'(t) + b \cdot y(t) = c$$.
+The Laplace transform applied to this ODE gives: 
+
+1. The original differential equation is :
+   $$a \cdot y'(t) + b \cdot y(t) = c$$
+
+2. Replace c by u(t), which represents the system input:
+   $$a \cdot y'(t) + b \cdot y(t) = u(t)$$
+
+3. Let's apply the Laplace transform with zero initial conditions (y(0) = 0):
+   $$a(sY(s) - y(0)) + bY(s) = U(s)$$
+   $$asY(s) + bY(s) = U(s)$$  (car y(0) = 0)
+
+4. Let's factor Y(s):
+   $$(as + b)Y(s) = U(s)$$
+
+5. Let's isolate Y(s):
+   $$Y(s) = \frac{U(s)}{as + b}$$
+
+6. The transfer function H(s) is defined as the ratio Y(s)/U(s):
+   $$H(s) = \frac{Y(s)}{U(s)} = \frac{1}{as + b}$$
+
+Therefore, the transfer function is:
+
+$$H(s) = \frac{1}{as + b}$$
