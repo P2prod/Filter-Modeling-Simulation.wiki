@@ -61,6 +61,20 @@ $E=\frac{\frac{a_{2}}{Te}}{\frac{b_{2}}{Te} +b_{1} +b_{0} \cdotp Te}$
 
 ## Lead_lag filter recurrence equation :
 
+$H( p) =\frac{1+T1\cdotp p}{1+T2\cdotp p}$
+
+$\frac{Y( p)}{U( p)} =\frac{1+T1\cdotp p}{1+T2\cdotp p}$
+
+$Y( p) \cdotp ( 1+T2\cdotp p) =U( p) \cdotp ( 1+T1\cdotp p)$
+
+$Y( p) \cdotp T2\cdotp p+Y( p) =\ U( p) \cdotp T1\cdotp p+U( p)$
+
+$T2\cdotp \frac{dy( t)}{dt} +y( t) =T1\cdotp \frac{du( t)}{dt} +u( t)$
+
+$T2\cdotp \frac{y_{n} -y_{n-1}}{Te} +y_{n-1} =T1\cdotp \frac{u_{n} -u_{n-1}}{Te} +u_{n-1}$
+
+$\boxed{y_{n} =\left( 1-\frac{Te}{T2}\right) \cdotp y_{n-1} +\frac{T1}{T2} \cdotp u_{n} +\frac{Te-T1}{T2} \cdotp u_{n-1}}$
+
 
 ## Filtered derivative function recurrence equation :
 The transfer function of the filtered derivative function is the following one :
