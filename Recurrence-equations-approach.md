@@ -92,3 +92,40 @@ with
 $\boxed{a=\frac{T_{1}}{T_{2}}}$   
 $b=-\frac{T_{1}}{T_{2}}$   
 $c=\frac{T_{2} -Te}{T_{2}}$
+
+### Alternative
+The transfer function of the filtered derivative function is the following one :
+
+$\boxed{S=\frac{\ T_{1} \cdot p}{\ 1+\ T_{2} \cdot p} \cdot E}$
+
+with E = input and S = output, p is the Laplace variable.
+
+This transfer function is converted in the time domain in the following equation :
+
+$\boxed{\ T_{1} \cdot \frac{de}{dt} \ =\ T_{2} \cdot \frac{ds}{dt} +s} $
+
+Let assume :
+
+$\boxed{\frac{de}{dt} =\ \frac{e_{n} -e_{n-1}}{T_{e}}} \ and\ \boxed{\frac{ds}{dt} =\ \frac{s_{n} -s_{n-1}}{T_{e}}}$
+
+where $\displaystyle T_{e}$ is the sampling period.
+
+If we inject these assumptions, then we get :
+
+$\boxed{\ T_{1} \cdot \frac{e_{n} -e_{n-1}}{T_{e}} \ =\ T_{2} \cdot \ \frac{s_{n} -s_{n-1}}{T_{e}} +s_{n}}$
+
+Then, if we expand this equation, we get:
+
+$\boxed{s_{n} =\frac{T_{1}}{T_{2} +T_{e}} \cdot e_{n} -\frac{T_{1}}{T_{2} +T_{e}} \cdot e_{n-1} +\frac{T_{2}}{T_{2} +T_{e}} \cdot s_{n-1}}$
+
+Then, we have :
+
+$\textcolor[rgb]{1,1,1}{\boxed{s_{n} =a\cdot e_{n} +b\cdot e_{n-1} +c\cdot s_{n-1}}}$
+
+with : 
+
+$\displaystyle \boxed{a=\frac{T_{1}}{T_{2} +T_{e}}}$ 
+
+$\displaystyle \boxed{b=-\frac{T_{1}}{T_{2} + T_{e}}}$  
+
+$\displaystyle \boxed{c=\frac{T_{2}}{T_{2} +T_{e}}}$
