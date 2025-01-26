@@ -3,7 +3,7 @@ To analyze a filter, different types of analysis are available, depending on the
 - **frequency analysis**: an alternating signal is injected at the filter input, whose frequency will “sweep” from fmin to fmax, so that amplitude and phase are displayed as a function of frequency at the filter output. These are Bode curves, Nyquist curves, etc.
 
 ## Temporal analysis
-Two types of signal are used for this kind of analysis:
+The most commonly used types of time signals are step, impulse and ramp.
 
 ### 1. Step response
 
@@ -15,3 +15,5 @@ Of course, it is possible to use a step with heigt different from 1.
 Generally, $$t_0$$ = 0.
 
 ### 2. Impulse response (also called pulse response)
+
+###  3. Ramp response
