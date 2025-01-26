@@ -4,6 +4,7 @@ To analyze a filter, different types of analysis are available, depending on the
 
 ## Temporal analysis
 The most commonly used types of time signals are step, impulse and ramp. This short list is not exhaustive. In fact, all kinds of time signals can be used, depending on the filter's analysis requirements.   
+Of course, the response is depending of the kind of filter used and its parameters. 
 
 ### 1. Step response
 
