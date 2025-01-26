@@ -2,7 +2,9 @@
 ## Purpose
 
 Analog filters such as low-pass, high-pass, etc. can be modeled and simulated using a variety of techniques and tools. This blog reviews some of these techniques.
-Although the theory behind analog filters has been known for a long time, it's a good idea to have a quick look at the equations that characterize them, as a sort of memo. This is what I propose to do on this blog, by presenting the most well-known filters
+Although the theory behind analog filters has been known for a long time, it's a good idea to have a quick look at the equations that characterize them, as a sort of memo. This is what I propose to do on this blog, by presenting the most well-known filters.
+
+Remark: discrete-time filters are not covered.
 
 ## Contents
 
