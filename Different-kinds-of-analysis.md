@@ -26,7 +26,10 @@ The Laplace transform of a pulse is $$1$$
 
 ###  3. Ramp response
 
-A ramp signal is a straight line with slope $$\alpha$$, for positive values of t and zero for negative t.
+A ramp signal is a straight line with slope $$\alpha$$, for t > $$t_0$$ and zero otherwise.
+
+![Ramp](https://github.com/user-attachments/assets/185b2026-abcc-4d37-bf1f-094adfa8c6da)
+
 
 The Laplace transform of a ramp function is $$\frac{1}{2^2}$$
 
