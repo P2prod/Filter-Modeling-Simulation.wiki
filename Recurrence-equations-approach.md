@@ -1,9 +1,9 @@
 # Recurrence equations approach
-This chapter shows how to model an analog filter in a discrete way, so that it can be simulated with a spreadsheet program like EXCEL, for example. The distance between two consecutive values is called the sampling period and is denoted Te or Ts.
+This chapter shows how to model an analog filter in a discrete way, so that it can be simulated with a spreadsheet program like EXCEL, for example. The distance between two consecutive values $$dt$$ is called the sampling period and is denoted Te or Ts.
 
 There are several methods for doing this, and the one I've chosen is the following:
 
-each calculation step is represented as an element of a sequence $$u_n$$, $$y_n$$, etc. The derivative of u(t) is modeled by $$u_n - u_{n-1}$$ divided by Te, which is simply the time between two samples.
+each calculation step is represented as an element of a sequence $$u_n$$, $$y_n$$, etc. The derivative of u(t) is modeled by $$u_n - u_{n-1}$$ divided by Te, which is simply the time between two samples: $$Te = dt = t_n - t_{n-1}$$.
 We therefore have $\frac{du( t)}{dt} = \frac{u_{n} -u_{n-1}}{Te}$ for the derivative of u and we do the same for that of y, and again the same for the second derivatives.
 
 In EXCEL, this process is remarkably simple, but it is possible to model and simulate this method in non-spreadsheet software such as Scilab, Matlab, Mathcad and so on. In this case, the recurrence equation is used directly.
@@ -63,6 +63,32 @@ $E=\frac{\frac{a_{2}}{Te}}{\frac{b_{2}}{Te} +b_{1} +b_{0} \cdotp Te}$
 
 
 ## Filtered derivative function recurrence equation :
+The transfer function of the filtered derivative function is the following one :
 
+$S=\frac{\ T_{1} \cdot p}{\ 1+\ T_{2} \cdot p} \cdot E$ with E the filter input, S the filter output and p the Laplace variable
 
+This transfer function is converted in the time domain in the following equation :
 
+${\ T_{1} \cdot \frac{de}{dt} \ =\ T_{2} \cdot \frac{ds}{dt} +s}$
+
+Let assume :
+
+$\frac{de}{dt} =\ \frac{e_{n} -e_{n-1}}{T_{e}}$  and  $$\frac{ds}{dt} =\ \frac{s_{n} -s_{n-1}}{T_{e}}$$
+
+Then, the function becomes: 
+
+$T_{1} \cdot \frac{e_{n} -e_{n-1}}{T_{e}} \ =\ T_{2} \cdot \ \frac{s_{n} -s_{n-1}}{T_{e}} +s_{n-1}$
+
+Now, if we expand this equation, we get:
+
+$s_{n} =\frac{T_{1}}{T_{2}} \cdot e_{n} -\frac{T_{1}}{T_{2}} \cdot e_{n-1} +\frac{T_{2} -Te}{T_{2}} \cdot s_{n-1}$
+
+That is: 
+
+$\textcolor[rgb]{1,1,1}{\boxed{s_{n} =a\cdot e_{n} +b\cdot e_{n-1} +c\cdot s_{n-1}}}$ 
+
+with 
+
+$\boxed{a=\frac{T_{1}}{T_{2}}}$   
+$b=-\frac{T_{1}}{T_{2}}$   
+$c=\frac{T_{2} -Te}{T_{2}}$
