@@ -1,6 +1,6 @@
 
 The transfer functions are presented with the filter parameters: time constants $$\tau$$ or T and damping coefficient z or $$\zeta$$.
-In some cases, the transfer functions will use components such as R, L, C that form the filter.
+In some cases, the transfer functions will use components such as R, L, C that form the filter. To know more about Laplace transforms see <https://lpsa.swarthmore.edu/LaplaceXform/FwdLaplace/LaplaceFuncs.html>
 
 ## 1st order filters
 For RC filter, the time constant $$\tau = R \cdot C$$
