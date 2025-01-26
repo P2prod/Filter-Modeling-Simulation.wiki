@@ -8,6 +8,8 @@ We therefore have $\frac{du( t)}{dt} = \frac{u_{n} -u_{n-1}}{Te}$ for the deriva
 
 In EXCEL, this process is remarkably simple, but it is possible to model and simulate this method in non-spreadsheet software such as Scilab, Matlab, Mathcad and so on. In this case, the recurrence equation is used directly.
 
+## 1st order filter recurrence equation :
+
 ## 2nd order filter recurrence equation :
 
 The general form of the transfer function is :
@@ -57,7 +59,10 @@ $D=\frac{-2\cdotp \frac{a_{2}}{Te} -a_{1}}{\frac{b_{2}}{Te} +b_{1} +b_{0} \cdotp
 
 $E=\frac{\frac{a_{2}}{Te}}{\frac{b_{2}}{Te} +b_{1} +b_{0} \cdotp Te}$
 
-# Example :
+## Lead_lag filter recurrence equation :
+
+
+## Filtered derivative function recurrence equation :
 
 
 
