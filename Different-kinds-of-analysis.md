@@ -35,6 +35,6 @@ The Laplace transform of a ramp function starting at 0 is $$\frac{1}{2^2}$$
 
 # Frequency analysis
 
-__under construction
+_under construction_
 
 
