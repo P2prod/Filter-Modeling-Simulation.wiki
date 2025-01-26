@@ -9,6 +9,19 @@ We therefore have $\frac{du( t)}{dt} = \frac{u_{n} -u_{n-1}}{Te}$ for the deriva
 In EXCEL, this process is remarkably simple, but it is possible to model and simulate this method in non-spreadsheet software such as Scilab, Matlab, Mathcad and so on. In this case, the recurrence equation is used directly.
 
 ## 1st order filter recurrence equation :
+$H( p) =\frac{1}{1+T\cdotp p}$
+
+$\frac{Y( p)}{U( p)} =\frac{1}{1+T\cdotp p}$
+
+$Y( p) \cdotp ( 1+T\cdotp p) =U( p) $
+
+$Y( p) \cdotp T\cdotp p+Y( p) =\ U( p) $
+
+$T\cdotp \frac{dy( t)}{dt} +y( t) =u( t)$
+
+$T\cdotp \frac{y_{n} -y_{n-1}}{Te} +y_{n-1} =u_{n-1}$
+
+$\boxed{y_{n} =\left( 1-\frac{Te}{T}\right) \cdotp y_{n-1} +\frac{Te}{T} \cdotp u_{n-1}}$
 
 ## 2nd order filter recurrence equation :
 
