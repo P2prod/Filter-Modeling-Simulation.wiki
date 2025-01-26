@@ -2,7 +2,7 @@ To analyze a filter, different types of analysis are available, depending on the
 - **temporal analysis** : a temporal stimulus is injected at the filter input and the filter output is analyzed as a function of time.
 - **frequency analysis**: an alternating signal is injected at the filter input, whose frequency will “sweep” from fmin to fmax, so that amplitude and phase are displayed as a function of frequency at the filter output. These are Bode curves, Nyquist curves, etc.
 
-## Temporal analysis
+# Temporal analysis
 The most commonly used types of time signals are step, impulse and ramp. This short list is not exhaustive. In fact, all kinds of time signals can be used, depending on the filter's analysis requirements (for example, exponential, sine, cosine, triangle, square wave forms, etc.).   
 Of course, the response is depending of the kind of filter used and its parameters. 
 
@@ -32,5 +32,8 @@ A ramp signal is a straight line with slope $$\alpha$$, for t > $$t_0$$ and zero
 
 
 The Laplace transform of a ramp function starting at 0 is $$\frac{1}{2^2}$$
+
+# Frequency analysis
+
 
 
