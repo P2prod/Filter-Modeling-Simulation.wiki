@@ -1,7 +1,7 @@
 # Why ODEs?
 
 Because an ODE (ordinary differential equation) is the same thing than a transfer function.
-Laplace, a french mathematician, developed an ingenious method for easily “solving” ODEs using the transform named after him.
+Laplace, a french mathematician, developed an ingenious method based on ready-to-use tables for easily “solving” ODEs using the transform named after him (to know more about tables see <https://lpsa.swarthmore.edu/LaplaceZTable/LaplaceZFuncTable.html>).
 This was in 1812.
 
 ## Principle
