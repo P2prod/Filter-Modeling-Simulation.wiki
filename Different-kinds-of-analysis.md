@@ -17,4 +17,7 @@ Generally, $$t_0$$ = 0.
 
 ### 2. Impulse response (also called pulse response)
 
+For a continuous-time filter, the mathematical model of a pulse is a Dirac distribution. This is an impulse of infinite height at t = 0 and zero everywhere else, and whose integral is equal to 1. In other words, it's a pretty difficult function to model. However, mathematical calculation and simulation software offer this functionality as standard (Matlab, Scilab, Python with packages such as Control or Tbcontrol, etc.).
+Alternatively, you can use “approximate” functions to obtain very precise results (see <https://www.tau.ac.il/~tsirel/dump/Static/knowino.org/wiki/Dirac_delta_function.html>).
+
 ###  3. Ramp response
