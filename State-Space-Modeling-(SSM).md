@@ -17,3 +17,10 @@ where <math>X(t)</math> is the state vector, <math>U(t)</math> is the input vect
 Besides, this system of equations can be represented in graphical form as follows:
 ![SSM standard block diagram](https://github.com/user-attachments/assets/d228a57c-1cb3-4db5-9cb5-d55139eac3a2)
 _Note: SimuLink offers this possibility from the outset, allowing you to work directly on a system according to its SSM diagram._
+
+# Example of a system described with differential equations
+Let's take the serial RLC circuit as an example.
+
+![RLC series circuit](https://github.com/user-attachments/assets/3eb30c13-143d-4c04-8ed9-cbfcb75ca74e)
+
+
