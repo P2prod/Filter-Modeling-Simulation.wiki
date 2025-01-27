@@ -23,4 +23,9 @@ Let's take the serial RLC circuit as an example.
 
 ![RLC series circuit](https://github.com/user-attachments/assets/3eb30c13-143d-4c04-8ed9-cbfcb75ca74e)
 
+$\displaystyle R$ is the resistor of the circuit, $\displaystyle L$ is the self-inductance of the circuit and $\displaystyle C$ is the capacitor of the circuit.
 
+
+$\displaystyle U$ is the input voltage of the system, $\displaystyle i(t)$ is the current flowing through the circuit, $\displaystyle v_c(t)$ is the voltage across the capacitor $\displaystyle C$ and also the output of the circuit, because we want to focus on the capacitor state.
+
+_Note: If we wanted to focus on the state of the inductor, the output of the system would have been the voltage at the terminals of the inductor, or why not its current. So the state matrices that follow would have been different._
