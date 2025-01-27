@@ -44,7 +44,7 @@ $$X' = \begin{bmatrix} {di(t) \over dt}  \\\ {dv_v(t) \over dt} \end{bmatrix} $$
 * The parameters are $R$, $L$ and $C$,
 * The output is the voltage across the capacitor $v_c(t)$.
 
-The differential equations governing this circuit are:
+**The differential equations governing this circuit are:**
 
 $(1) : U = R.i(t) + L{di(t) \over dt} + v_c(t)$
 
@@ -56,10 +56,10 @@ From (1) we can write : ${di(t) \over dt} = -\frac{R}{L}.i(t) - \frac{v_c(t)}{L}
 
 From (2) we can write : ${dv_c(t) \over dt} = \frac{i(t)}{C}$
 
-Then we get : $X' = \begin{bmatrix} -\frac{R}{L}.i(t) - \frac{v_c(t)}{L} + \frac{U}{L}  \\ {i(t) \over C} \end{bmatrix}$
+Then we get : $X' = \begin{bmatrix} -\frac{R}{L}.i(t) - \frac{v_c(t)}{L} + \frac{U}{L}  \\\ {i(t) \over C} \end{bmatrix}$
 
-By rearranging the equations of the matrix $X'$ as a function of $X$ and $U$, we obtain :  $\boxed { X' = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\ {1 \over C} & 0\end{bmatrix}\begin{bmatrix} i(t) \\ {v_c(t)} \end{bmatrix} + \begin{bmatrix} -\frac{1}{L} \\ {0} \end{bmatrix}[U]}$
+By rearranging the equations of the matrix $X'$ as a function of $X$ and $U$, we obtain :  $\boxed { X' = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 0\end{bmatrix}\begin{bmatrix} i(t) \\\ {v_c(t)} \end{bmatrix} + \begin{bmatrix} -\frac{1}{L} \\\ {0} \end{bmatrix}[U]}$
 
-where  $A = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\ {1 \over C} & 0\end{bmatrix}$, $X = \begin{bmatrix} i(t) \\ {v_c(t)} \end{bmatrix}$, $B = \begin{bmatrix} -\frac{1}{L} \\ {0} \end{bmatrix}$, $u = [U]$
+where  $A = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 0\end{bmatrix}$, $X = \begin{bmatrix} i(t) \\\ {v_c(t)} \end{bmatrix}$, $B = \begin{bmatrix} -\frac{1}{L} \\\ {0} \end{bmatrix}$, $u = [U]$
 
 
