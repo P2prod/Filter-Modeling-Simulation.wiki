@@ -9,8 +9,10 @@ We therefore have $\frac{du( t)}{dt} = \frac{u_{n} -u_{n-1}}{Te}$ for the deriva
 In EXCEL, this process is remarkably simple, but it is possible to model and simulate this method in non-spreadsheet software such as Scilab, Matlab, Mathcad and so on. In this case, the recurrence equation is used directly.
 
 ## 1st order filter recurrence equation :
+Let's start from the transfer function:
 $\displaystyle H( p) =\frac{1}{1+T\cdotp p}$
 
+So, we have:
 $\displaystyle \frac{Y( p)}{U( p)} =\frac{1}{1+T\cdotp p}$
 
 $\displaystyle Y( p) \cdotp ( 1+T\cdotp p) =U( p) $
@@ -19,7 +21,11 @@ $\displaystyle Y( p) \cdotp T\cdotp p+Y( p) =\ U( p) $
 
 $\displaystyle T\cdotp \frac{dy( t)}{dt} +y( t) =u( t)$
 
+Now, let's introduce Te (or Ts) that is the sampling preriod which represents the difference between two consecutive calculations, i.e. the time step:
+
 $\displaystyle T\cdotp \frac{y_{n} -y_{n-1}}{Te} +y_{n-1} =u_{n-1}$
+
+The final equation is:
 
 $\displaystyle \boxed{y_{n} =\left( 1-\frac{Te}{T}\right) \cdotp y_{n-1} +\frac{Te}{T} \cdotp u_{n-1}}$
 
