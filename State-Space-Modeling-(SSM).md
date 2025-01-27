@@ -84,6 +84,8 @@ $C = [0 ;  1]$ and $D = [0]$
 
 **Summary**
 
+***
+
 $$\boxed
 {
 A = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 0\end{bmatrix}
@@ -103,3 +105,5 @@ C = \begin{bmatrix} 0 & 1 \\ \end{bmatrix}
 $$
 
 $$\boxed {D = [0]}$$
+
+***
