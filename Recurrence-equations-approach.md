@@ -10,9 +10,11 @@ In EXCEL, this process is remarkably simple, but it is possible to model and sim
 
 ## 1st order filter recurrence equation :
 Let's start from the transfer function:
+
 $\displaystyle H( p) =\frac{1}{1+T\cdotp p}$
 
 So, we have:
+
 $\displaystyle \frac{Y( p)}{U( p)} =\frac{1}{1+T\cdotp p}$
 
 $\displaystyle Y( p) \cdotp ( 1+T\cdotp p) =U( p) $
