@@ -1,6 +1,6 @@
 # Page de test
 
-encadré : 
+## encadré : 
 `y(t) = 2t + 1`
 
 autre méthode : 
@@ -10,3 +10,4 @@ autre méthode :
 | Formule           |
 |-------------------|
 | y(t) = 2t + 1     |
+
