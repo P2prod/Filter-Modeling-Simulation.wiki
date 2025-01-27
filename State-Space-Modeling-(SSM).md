@@ -29,3 +29,9 @@ $\displaystyle R$ is the resistor of the circuit, $\displaystyle L$ is the self-
 $\displaystyle U$ is the input voltage of the system, $\displaystyle i(t)$ is the current flowing through the circuit, $\displaystyle v_c(t)$ is the voltage across the capacitor $\displaystyle C$ and also the output of the circuit, because we want to focus on the capacitor state.
 
 _Note: If we wanted to focus on the state of the inductor, the output of the system would have been the voltage at the terminals of the inductor, or why not its current. So the state matrices that follow would have been different._
+
+Now, let's consider the state space variables :
+
+* The input of the system is the source voltage $\displaystyle U$, 
+* The state variables of this circuit are : $\displaystyle i(t) and $\displaystyle v_c(t)$, beacuse these variables characterise the state of the system at each instant , considering we focuse on the capacitor (it is our choice). So, we can write:
+
