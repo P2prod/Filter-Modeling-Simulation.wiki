@@ -132,7 +132,7 @@ $Y(p)$ is the Laplace transform of $v_c(t)$, which is the voltage across the cap
 
 **Its tranfer function is the following one:**
 
-The transfer function of such a circuit is : ${Y(p) \over U(p)}=\frac{1}{L.C.p^2.+R.C.p+1}=\frac{1}{(\tau.p)^2.+2.z.\tau.p+1}$ where :
+The transfer function of such a circuit is : $\displaystyle {Y(p) \over U(p)}=\frac{1}{L.C.p^2.+R.C.p+1}=\frac{1}{(\tau.p)^2.+2.z.\tau.p+1}$ where :
 
 * $\tau$ is the time constant of the filter : $=\sqrt{L.C}$
 * $p$ is Laplace variable,
