@@ -140,13 +140,13 @@ The transfer function of such a circuit is : ${Y(p) \over U(p)}=\frac{1}{\\L.C.p
 
 Let's develop the transfer function:
 
-${\\(L.C.p^2.+R.C.p+1)}.Y(p)=U(p)$
+$(L.C.p^2.+R.C.p+1).Y(p)=U(p)$
 
 $L.C.Y(p).p^2+R.C.Y(p).p+Y(p)=U(p)$
 
 Inverse Laplace transform gives :
 
-$(1) :  L.C.{\operatorname{d}^2\!y(t)\over\operatorname{d}\!t^2}+R.C.{\operatorname{d}\!y(t)\over\operatorname{d}\!t}+y(t)=u(t)$
+$(1) :  L.C.{\frac{{d}^2}y(t)}{dt^2}+R.C.{\frac{dy(t)}{dt}+y(t)=u(t)$
 
 Now we have a second order differential equation. Let's transfom it into a first order differential equation system :
 
