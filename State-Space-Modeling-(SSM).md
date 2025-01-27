@@ -181,7 +181,7 @@ $$=\begin{bmatrix} x_2 \\\ -{1 \over L.C}x_1-{R \over L}x_2+{u \over L.C} \end{b
 $$=\begin{bmatrix} 0 & 1 \\\ -{1 \over L.C} & -{R \over L} \end{bmatrix}$$ 
 x $$\begin{bmatrix} x_1  \\\ x_2 \end{bmatrix}$$ 
 + $$\begin{bmatrix} 0 \\\ {1 \over L.C} \end{bmatrix}$$ 
-x $U$
+. $U$
 
 As we have $y(t)=x_1$, then :
 
