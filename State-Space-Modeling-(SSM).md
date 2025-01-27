@@ -125,3 +125,55 @@ Let's take the same serial RLC circuit as above. It can be depicted by the follo
 ${\displaystyle Y(p)}$ is the output of the system. The box represents the behavior of the system. It is the transfer function. This representation is universal and can be applied to any system.
 
 ![image](https://github.com/user-attachments/assets/90ec97cf-e5e8-40f6-a46a-43fc91077b80)
+
+$U(p)$ is the Laplace transform of $u(t)$,  which is the supply voltage of the circuit.
+
+$Y(p)$ is the Laplace transform of $v_c(t)$, which is the voltage across the capacitor.
+
+**Its tranfer function is the following one:**
+
+The transfer function of such a circuit is : ${Y(p) \over U(p)}=\frac{1}{\\L.C.p^2.+R.C.p+1}=\frac{1}{\\(\tau.p)^2.+2.z.\tau.p+1}$ where :
+
+* $\tau$ is the time constant of the filter : $=\sqrt{L.C}$
+* $p$ is Laplace variable,
+* $z$ is the filter damping coefiicient $=\frac{1}{2}.R.\sqrt{{C \over L}}$
+
+Let's develop the transfer function:
+
+${\\(L.C.p^2.+R.C.p+1)}.Y(p)=U(p)$
+
+$L.C.Y(p).p^2+R.C.Y(p).p+Y(p)=U(p)$
+
+Inverse Laplace transform gives :
+
+$(1) :  L.C.{\operatorname{d}^2\!y(t)\over\operatorname{d}\!t^2}+R.C.{\operatorname{d}\!y(t)\over\operatorname{d}\!t}+y(t)=u(t)$
+
+Now we have a second order differential equation. Let's transfom it into a first order differential equation system :
+
+Let's do the following replacements :
+
+* $y(t)=x_1$
+* ${\operatorname{d}\!y(t)\over\operatorname{d}\!t}=x_2$
+* $u(t)=u$
+
+By the way, we have got $$X=\begin{bmatrix} x_1 \\\ x_2 \end{bmatrix}$$ then $$X'=\begin{bmatrix} x'_1 \\\ x'_2 \end{bmatrix}=\begin{bmatrix} ? \\\ ? \end{bmatrix}$$
+
+According to the previous changes in variables, we have : $x'_1=x_2$
+
+In the same way,we can say that the differential equation (1) becomes : $L.C.x'_2+R.C.x_2+x_1=u$. From this équation, we can extract $x'_2 =-{1 \over L.C}x_1-{R \over L}x_2+{u \over L.C}$
+
+That's it, we have $x'_1</math> and <math>x'_2$.
+
+Then : 
+
+$$X'=\begin{bmatrix} x'_1 \\\ x'_2 \end{bmatrix}
+=\begin{bmatrix} x_2 \\\ -{1 \over L.C}x_1-{R \over L}x_2+{u \over L.C} \end{bmatrix}
+=\begin{bmatrix} 0 & 1 \\\ -{1 \over L.C} & -{R \over L} \end{bmatrix}.\begin{bmatrix} x_1  \\\ x_2 \end{bmatrix}
++\begin{bmatrix} 0 \\\ {1 \over L.C} \end{bmatrix}$$.
+
+As we have $y(t)=x_1$, then :
+
+$$Y=\begin{bmatrix} 1 & 0 \\  \end{bmatrix}\begin{bmatrix} x_1 \\\ x_2 \end{bmatrix}$$
+
+So we can express now the canonical matrices of the system : 
+$$A=\begin{bmatrix} 0 & 1 \\\ -{1 \over L.C} & -{R \over L} \end{bmatrix}$$ $$B=\begin{bmatrix} 0 \\\ {1 \over L.C} \end{bmatrix}$$ $$C=\begin{bmatrix} 1 & 0 \\  \end{bmatrix}$$, $$D=[0]$$
