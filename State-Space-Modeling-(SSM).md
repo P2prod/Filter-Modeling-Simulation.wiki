@@ -148,17 +148,23 @@ $L.C.Y(p).p^2+R.C.Y(p).p+Y(p)=U(p)$
 
 Inverse Laplace transform gives :
 
-$(1) :  \LC \cdot y"(t) + RC \cdot y'(t) + y(t) = u(t)$$
+$(1) :  L.C \cdot y"(t) + R.C \cdot y'(t) + y(t) = u(t)$$
 
 Now we have a second order differential equation. Let's transfom it into a first order differential equation system :
 
 Let's do the following replacements :
 
 * $y(t)=x_1$
-* ${\\frac{dy(t)}{dt}=x_2$
+* $y'(t)=x_2$
 * $u(t)=u$
 
-By the way, we have got $$X=\begin{bmatrix} x_1 \\\ x_2 \end{bmatrix}$$ then $$X'=\begin{bmatrix} x'_1 \\\ x'_2 \end{bmatrix}=\begin{bmatrix} ? \\\ ? \end{bmatrix}$$
+By the way, we have got 
+
+$$X=\begin{bmatrix} x_1 \\\ x_2 \end{bmatrix}$$
+
+then 
+
+$$X'=\begin{bmatrix} x'_1 \\\ x'_2 \end{bmatrix}=\begin{bmatrix} ? \\\ ? \end{bmatrix}$$
 
 According to the previous changes in variables, we have : $x'_1=x_2$
 
