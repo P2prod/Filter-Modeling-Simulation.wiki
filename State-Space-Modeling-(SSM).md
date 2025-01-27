@@ -83,7 +83,7 @@ regarding the state variables.
 
 As a result, we have 
 
-$$C = \begin{bmatrix} 0 & 1\\ \end{bmatrix}$ and $D = [0]$$
+$$C = \begin{bmatrix} 0 & 1\\ \end{bmatrix}$$ and $D = [0]$
 
 **Summary**
 
