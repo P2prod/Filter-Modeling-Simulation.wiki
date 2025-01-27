@@ -56,10 +56,16 @@ From (1) we can write : ${di(t) \over dt} = -\frac{R}{L}.i(t) - \frac{v_c(t)}{L}
 
 From (2) we can write : ${dv_c(t) \over dt} = \frac{i(t)}{C}$
 
-Then we get : $X' = \begin{bmatrix} -\frac{R}{L}.i(t) - \frac{v_c(t)}{L} + \frac{U}{L}  \\\ {i(t) \over C} \end{bmatrix}$
+Then we get : 
 
-By rearranging the equations of the matrix $X'$ as a function of $X$ and $U$, we obtain :  $\boxed { X' = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 0\end{bmatrix}\begin{bmatrix} i(t) \\\ {v_c(t)} \end{bmatrix} + \begin{bmatrix} -\frac{1}{L} \\\ {0} \end{bmatrix}[U]}$
+$$X' = \begin{bmatrix} -\frac{R}{L}.i(t) - \frac{v_c(t)}{L} + \frac{U}{L}  \\\ {i(t) \over C} \end{bmatrix}$$
 
-where  $A = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 0\end{bmatrix}$, $X = \begin{bmatrix} i(t) \\\ {v_c(t)} \end{bmatrix}$, $B = \begin{bmatrix} -\frac{1}{L} \\\ {0} \end{bmatrix}$, $u = [U]$
+By rearranging the equations of the matrix $X'$ as a function of $X$ and $U$, we obtain : 
+ 
+$$\boxed { X' = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 0\end{bmatrix}\begin{bmatrix} i(t) \\\ {v_c(t)} \end{bmatrix} + \begin{bmatrix} -\frac{1}{L} \\\ {0} \end{bmatrix}[U]}$$
+
+where  
+
+$$A = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 0\end{bmatrix}$, $X = \begin{bmatrix} i(t) \\\ {v_c(t)} \end{bmatrix}$, $B = \begin{bmatrix} -\frac{1}{L} \\\ {0} \end{bmatrix}$, $u = [U]$$
 
 
