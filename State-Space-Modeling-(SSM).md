@@ -132,7 +132,9 @@ $Y(p)$ is the Laplace transform of $v_c(t)$, which is the voltage across the cap
 
 **Its tranfer function is the following one:**
 
-The transfer function of such a circuit is : $\displaystyle {Y(p) \over U(p)}=\frac{1}{L.C.p^2.+R.C.p+1}=\frac{1}{(\tau.p)^2.+2.z.\tau.p+1}$ where :
+The transfer function of such a circuit is : 
+
+$\displaystyle {Y(p) \over U(p)}=\frac{1}{L.C.p^2.+R.C.p+1}=\frac{1}{(\tau.p)^2.+2.z.\tau.p+1}$ where :
 
 * $\tau$ is the time constant of the filter : $=\sqrt{L.C}$
 * $p$ is Laplace variable,
@@ -146,14 +148,14 @@ $L.C.Y(p).p^2+R.C.Y(p).p+Y(p)=U(p)$
 
 Inverse Laplace transform gives :
 
-$(1) :  L.C.{\frac{{d}^2}y(t)}{dt^2}+R.C.{\frac{dy(t)}{dt}+y(t)=u(t)$
+$(1) :  L.C.{\frac{d^2 y(t)}{dt^2}+R.C.{\frac{dy(t)}{dt}+y(t)=u(t)$
 
 Now we have a second order differential equation. Let's transfom it into a first order differential equation system :
 
 Let's do the following replacements :
 
 * $y(t)=x_1$
-* ${\operatorname{d}\!y(t)\over\operatorname{d}\!t}=x_2$
+* ${\\frac{dy(t)}{dt}=x_2$
 * $u(t)=u$
 
 By the way, we have got $$X=\begin{bmatrix} x_1 \\\ x_2 \end{bmatrix}$$ then $$X'=\begin{bmatrix} x'_1 \\\ x'_2 \end{bmatrix}=\begin{bmatrix} ? \\\ ? \end{bmatrix}$$
