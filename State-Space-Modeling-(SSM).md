@@ -7,6 +7,7 @@ The fundamental components of a state-space model include state variables, input
 The following example illustrates this perfectly.
 
 
+![SSM standard block diagram](https://github.com/user-attachments/assets/d228a57c-1cb3-4db5-9cb5-d55139eac3a2)
 
 Mathematically, a state-space model is usually represented by a set of first-order differential or difference equations. The continuous-time representation is given by the following system of equations: 
  
