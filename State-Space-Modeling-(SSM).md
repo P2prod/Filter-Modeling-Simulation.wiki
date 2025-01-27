@@ -30,8 +30,11 @@ $\displaystyle U$ is the input voltage of the system, $\displaystyle i(t)$ is th
 
 _Note: If we wanted to focus on the state of the inductor, the output of the system would have been the voltage at the terminals of the inductor, or why not its current. So the state matrices that follow would have been different._
 
-Now, let's consider the state space variables :
+**Now, let's consider the state space variables :**
 
 * The input of the system is the source voltage $\displaystyle U$, 
 * The state variables of this circuit are : $\displaystyle i(t) and $\displaystyle v_c(t)$, beacuse these variables characterise the state of the system at each instant , considering we focuse on the capacitor (it is our choice). So, we can write:
+
+$$X = [ \begin{matrix} i(t) \\\ v_c(t) \end{matrix} ]$$, therefore, we get: 
+$$X' = [\begin{bmatrix} {di(t) \over dt}  \\\ {dv_v(t) \over dt} \end{bmatrix}]$$
 
