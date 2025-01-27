@@ -148,7 +148,7 @@ $L.C.Y(p).p^2+R.C.Y(p).p+Y(p)=U(p)$
 
 Inverse Laplace transform gives :
 
-$(1) :  L.C \cdot y"(t) + R.C \cdot y'(t) + y(t) = u(t)$$
+$(1) :  L \cdot C \cdot y"(t) + R \cdot C \cdot y'(t) + y(t) = u(t)$
 
 Now we have a second order differential equation. Let's transfom it into a first order differential equation system :
 
@@ -164,13 +164,13 @@ $$X=\begin{bmatrix} x_1 \\\ x_2 \end{bmatrix}$$
 
 then 
 
-$$X'=\begin{bmatrix} x'_1 \\\ x'_2 \end{bmatrix}=\begin{bmatrix} ? \\\ ? \end{bmatrix}$$
+$$X'=\begin{bmatrix} x'_1 \\\ x'_2 \end{bmatrix} = \begin{bmatrix} ? \\\ ? \end{bmatrix}$$
 
 According to the previous changes in variables, we have : $x'_1=x_2$
 
-In the same way,we can say that the differential equation (1) becomes : $L.C.x'_2+R.C.x_2+x_1=u$. From this équation, we can extract $x'_2 =-{1 \over L.C}x_1-{R \over L}x_2+{u \over L.C}$
+In the same way,we can say that the differential equation (1) becomes : $\displaystyle L.C.x'_2+R.C.x_2+x_1=u$. From this équation, we can extract $\displaystyle x'_2 =-{1 \over L.C}x_1-{R \over L}x_2+{u \over L.C}$
 
-That's it, we have $x'_1</math> and <math>x'_2$.
+That's it, we have $\displaystyle x'_1</math> and <math>x'_2$.
 
 Then : 
 
