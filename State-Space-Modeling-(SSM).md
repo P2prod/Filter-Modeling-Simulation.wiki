@@ -174,10 +174,10 @@ That's it, we have $\displaystyle x'_1$ and $\displaystyle x'_2$.
 
 Then : 
 
-$$X'=\begin{bmatrix} x'_1 \\\ x'_2 \end{bmatrix} 
-= \begin{bmatrix} x_2 \\\ -{1 \over L.C}x_1-{R \over L}x_2+{u \over L.C} \end{bmatrix} 
-= \begin{bmatrix} 0 & 1 \\\ -{1 \over L.C} & -{R \over L} \end{bmatrix} \cdot \begin{bmatrix} x_1  \\\ x_2 \end{bmatrix} 
-+ \begin{bmatrix} 0 \\\ {1 \over L.C} \end{bmatrix}$$.
+$$X'= \begin{bmatrix} x'_1 \\\ x'_2 \end{bmatrix}$$ 
+$$= \begin{bmatrix} x_2 \\\ -{1 \over L.C}x_1-{R \over L}x_2+{u \over L.C} \end{bmatrix} $$
+$$= \begin{bmatrix} 0 & 1 \\\ -{1 \over L.C} & -{R \over L} \end{bmatrix} \cdot \begin{bmatrix} x_1  \\\ x_2 \end{bmatrix} $$
+$$+ \begin{bmatrix} 0 \\\ {1 \over L.C} \end{bmatrix}$$.
 
 As we have $y(t)=x_1$, then :
 
