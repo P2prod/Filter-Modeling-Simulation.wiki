@@ -119,3 +119,9 @@ $$B -> \begin{bmatrix} b_1  \\\ b_2  \end{bmatrix}$$
 $$C -> \begin{bmatrix} c_1 & c_2 \\  \end{bmatrix}$$
 
 $$D -> \begin{bmatrix} d_1  \\  \end{bmatrix}$$
+
+# Example of a system described with a transfer function
+Let's take the same serial RLC circuit as above. It can be depicted by the following diagram, where ${\displaystyle U(p)}$ is the input of the system and 
+${\displaystyle Y(p)}$ is the output of the system. The box represents the behavior of the system. It is the transfer function. This representation is universal and can be applied to any system.
+
+![image](https://github.com/user-attachments/assets/90ec97cf-e5e8-40f6-a46a-43fc91077b80)
