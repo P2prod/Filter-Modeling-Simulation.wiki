@@ -7,9 +7,9 @@ The fundamental components of a state-space model include state variables, input
 The example given below illustrates this perfectly.
 
 Mathematically, a state-space model is usually represented by a set of first-order differential or difference equations. The continuous-time representation is given by the following system of equations: 
- 
-$$X'(t) = A.X(t) + B.U(t)$$
-$$Y(t) = C.X(t) + D.U(t) $$
+
+$$X'(t) = A.X(t) + B.U(t)$$ 
+$$Y(t) = C.X(t) + D.U(t) $$ 
 
 
 where $X(t)$ is the state vector, $U(t)$ is the input vector, $Y(t)$ is the output vector, and $A, B, C, D$ are matrices that define the dynamics of the system.
