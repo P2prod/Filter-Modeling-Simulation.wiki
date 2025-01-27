@@ -4,10 +4,7 @@ A state space model (SSM) is a mathematical framework used to describe dynamic s
 The fundamental components of a state-space model include state variables, input variables, output variables and parameters. State variables represent the internal state of the system at a given time, while input variables refer to the external influences affecting the system. The output variables are the measurable quantities resulting from the state of the system and the inputs. Parameters define the relationships and dynamics within the model, influencing how the state evolves over time.
 **Of course, this approach allows several variables (inputs, outputs, state variables) to be processed simultaneously, which is the strength of this methodology.** 
 
-The following example illustrates this perfectly.
-
-
-![SSM standard block diagram](https://github.com/user-attachments/assets/d228a57c-1cb3-4db5-9cb5-d55139eac3a2)
+The example given below illustrates this perfectly.
 
 Mathematically, a state-space model is usually represented by a set of first-order differential or difference equations. The continuous-time representation is given by the following system of equations: 
  
@@ -18,5 +15,5 @@ $$Y(t) = C.X(t) + D.U(t) $$
 where <math>X(t)</math> is the state vector, <math>U(t)</math> is the input vector, <math>Y(t)</math> is the output vector, and <math>A, B, C, D</math> are matrices that define the dynamics of the system.
 
 Besides, this system of equations can be represented in graphical form as follows:
-
+![SSM standard block diagram](https://github.com/user-attachments/assets/d228a57c-1cb3-4db5-9cb5-d55139eac3a2)
 _Note: SimuLink offers this possibility from the outset, allowing you to work directly on a system according to its SSM diagram. _
