@@ -74,10 +74,10 @@ we know that $Y(t) = C.X(t) + D.U(t)$. _Note that the matrix C is different from
 
 As we have $y(t) = v_c(t)$ , we can write that : 
 
-$$\boxed {Y = [0 \\ 1] \begin{bmatrix} i(t) \\\ v_c(t) \end{bmatrix}}$$ 
+$$\boxed {Y = [0   1] \begin{bmatrix} i(t) \\\ v_c(t) \end{bmatrix}}$$ 
 
 regarding the state variables.
 
 As a result, we have 
 
-$C = [0 \\ 1]$ and $D = [0]$
+$C = [0   1]$ and $D = [0]$
