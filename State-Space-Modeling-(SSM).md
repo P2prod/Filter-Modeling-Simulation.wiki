@@ -12,7 +12,7 @@ $$X'(t) = A.X(t) + B.U(t)$$
 $$Y(t) = C.X(t) + D.U(t) $$
 
 
-where <math>X(t)</math> is the state vector, <math>U(t)</math> is the input vector, <math>Y(t)</math> is the output vector, and <math>A, B, C, D</math> are matrices that define the dynamics of the system.
+where $X(t)$ is the state vector, $U(t)$ is the input vector, $Y(t)$ is the output vector, and $A, B, C, D$ are matrices that define the dynamics of the system.
 
 Besides, this system of equations can be represented in graphical form as follows:
 ![SSM standard block diagram](https://github.com/user-attachments/assets/d228a57c-1cb3-4db5-9cb5-d55139eac3a2)
@@ -71,9 +71,9 @@ $$X = \begin{bmatrix} i(t) \\\ {v_c(t)} \end{bmatrix}$$
 $$B = \begin{bmatrix} -\frac{1}{L} \\\ {0} \end{bmatrix}$$ 
 $$u = [U]$$
 
-**Now let's consider {\displaystyle Y}:**
+**Now let's consider ${\displaystyle Y}$:**
 
-we know that $Y(t) = C.X(t) + D.U(t)$. _Note that the matrix C is different from the capacitor C._
+we know that $Y(t) = C.X(t) + D.U(t)$. _(Note that the matrix C is different from the capacitor C)._
 
 As we have $y(t) = v_c(t)$ , we can write that : 
 
