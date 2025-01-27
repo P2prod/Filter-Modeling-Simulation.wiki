@@ -148,7 +148,7 @@ $L.C.Y(p).p^2+R.C.Y(p).p+Y(p)=U(p)$
 
 Inverse Laplace transform gives :
 
-$(1) :  $
+$(1) :  $$
 
 Now we have a second order differential equation. Let's transfom it into a first order differential equation system :
 
