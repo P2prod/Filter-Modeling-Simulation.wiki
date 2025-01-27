@@ -72,8 +72,8 @@ $$A = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 0\end{bmat
 
 we know that $Y(t) = C.X(t) + D.U(t)$. _Note that the matrix C is different from the capacitor C._
 
-As we have $y(t) = v_c(t) $ , we can write that : 
+As we have $y(t) = v_c(t)$ , we can write that : 
 
-$$\boxed {Y = \begin{bmatrix} 0 & 1 \\\ \end{bmatrix}\begin{bmatrix} i(t) \\\ v_c(t) \end{bmatrix}}$$ regarding the state variables.
+$$\boxed {Y = \begin{bmatrix} 0 & 1 \\ \end{bmatrix} \begin{bmatrix} i(t) \\\ v_c(t) \end{bmatrix}}$$ regarding the state variables.
 
-As a result, we have $$C = \begin{bmatrix} 0 & 1 \\\ \end{bmatrix}$$ and $D = [0]$
+As a result, we have $$C = \begin{bmatrix} 0 & 1 \\ \end{bmatrix}$$ and $D = [0]$
