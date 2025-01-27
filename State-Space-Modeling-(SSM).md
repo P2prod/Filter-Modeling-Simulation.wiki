@@ -184,7 +184,7 @@ $$\begin{bmatrix} x_1  \\\ x_2 \end{bmatrix}$$
 
 $$\begin{bmatrix} 0 \\\ {1 \over L.C} \end{bmatrix}$$ 
 
-$U$
+$$U$$
 
 As we have $y(t)=x_1$, then :
 
