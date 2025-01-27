@@ -107,3 +107,9 @@ $$
 $$\boxed {D = [0]}$$
 
 ***
+**Remark: for a second order system, the dimension of the matricies are always: **
+
+$$A -> \begin{bmatrix} a_1 & a_2 \\\ a_3 & a_4 \end{bmatrix}$$
+$$B -> \begin{bmatrix} b_1  \\\ b_2  \end{bmatrix}$$
+$$C -> \begin{bmatrix} c_1 & c_2 \\  \end{bmatrix}$$
+$$D -> \begin{bmatrix} d_1  \\  \end{bmatrix}</math>
