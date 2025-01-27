@@ -81,3 +81,25 @@ regarding the state variables.
 As a result, we have 
 
 $C = [0 ;  1]$ and $D = [0]$
+
+**Summary**
+
+$$\boxed
+{
+A = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 0\end{bmatrix}
+}
+$$
+
+$$\boxed
+{
+B = \begin{bmatrix} -\frac{1}{L} \\\ {0} \end{bmatrix}
+}
+$$
+
+$$\boxed
+{
+C = \begin{bmatrix} 0 & 1 \\ \end{bmatrix}
+}
+$$
+
+$$\boxed {D = [0]}$$
