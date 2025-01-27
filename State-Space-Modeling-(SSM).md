@@ -170,18 +170,22 @@ According to the previous changes in variables, we have : $x'_1=x_2$
 
 In the same way,we can say that the differential equation (1) becomes : $\displaystyle L.C.x'_2+R.C.x_2+x_1=u$. From this équation, we can extract $\displaystyle x'_2 =-{1 \over L.C}x_1-{R \over L}x_2+{u \over L.C}$
 
-That's it, we have $\displaystyle x'_1</math> and <math>x'_2$.
+That's it, we have $\displaystyle x'_1$ and $\displaystyle x'_2$.
 
 Then : 
 
-$$X'=\begin{bmatrix} x'_1 \\\ x'_2 \end{bmatrix}
-=\begin{bmatrix} x_2 \\\ -{1 \over L.C}x_1-{R \over L}x_2+{u \over L.C} \end{bmatrix}
-=\begin{bmatrix} 0 & 1 \\\ -{1 \over L.C} & -{R \over L} \end{bmatrix}.\begin{bmatrix} x_1  \\\ x_2 \end{bmatrix}
-+\begin{bmatrix} 0 \\\ {1 \over L.C} \end{bmatrix}$$.
+$$X'=\begin{bmatrix} x'_1 \\\ x'_2 \end{bmatrix} 
+= \begin{bmatrix} x_2 \\\ -{1 \over L.C}x_1-{R \over L}x_2+{u \over L.C} \end{bmatrix} 
+= \begin{bmatrix} 0 & 1 \\\ -{1 \over L.C} & -{R \over L} \end{bmatrix} \cdot \begin{bmatrix} x_1  \\\ x_2 \end{bmatrix} 
++ \begin{bmatrix} 0 \\\ {1 \over L.C} \end{bmatrix}$$.
 
 As we have $y(t)=x_1$, then :
 
 $$Y=\begin{bmatrix} 1 & 0 \\  \end{bmatrix}\begin{bmatrix} x_1 \\\ x_2 \end{bmatrix}$$
 
 So we can express now the canonical matrices of the system : 
-$$A=\begin{bmatrix} 0 & 1 \\\ -{1 \over L.C} & -{R \over L} \end{bmatrix}$$ $$B=\begin{bmatrix} 0 \\\ {1 \over L.C} \end{bmatrix}$$ $$C=\begin{bmatrix} 1 & 0 \\  \end{bmatrix}$$, $$D=[0]$$
+
+$$A=\begin{bmatrix} 0 & 1 \\\ -{1 \over L.C} & -{R \over L} \end{bmatrix}$$ 
+$$B=\begin{bmatrix} 0 \\\ {1 \over L.C} \end{bmatrix}$$ 
+$$C=\begin{bmatrix} 1 & 0 \\  \end{bmatrix}$$ 
+$$D=[0]$$
