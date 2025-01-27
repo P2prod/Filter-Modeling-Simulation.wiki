@@ -35,6 +35,12 @@ _Note: If we wanted to focus on the state of the inductor, the output of the sys
 * The input of the system is the source voltage $\displaystyle U$, 
 * The state variables of this circuit are : $\displaystyle i(t) and $\displaystyle v_c(t)$, beacuse these variables characterise the state of the system at each instant , considering we focuse on the capacitor (it is our choice). So, we can write:
 
-$$X = [ \begin{matrix} i(t) \\\ v_c(t) \end{matrix} ]$$, therefore, we get: 
-$$X' = [\begin{bmatrix} {di(t) \over dt}  \\\ {dv_v(t) \over dt} \end{bmatrix}]$$
+$$X = [ \begin{matrix} i(t) \\\ v_c(t) \end{matrix} ]$$
+
+Therefore, we get: 
+
+$$X' = \begin{bmatrix} {di(t) \over dt}  \\\ {dv_v(t) \over dt} \end{bmatrix} $$
+
+* The parameters are $R$, $L$ and $C$,
+* The output is the voltage across the capacitor $v_c(t)$.
 
