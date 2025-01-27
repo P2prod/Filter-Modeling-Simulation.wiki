@@ -32,10 +32,10 @@ _Note: If we wanted to focus on the state of the inductor, the output of the sys
 
 **Now, let's consider the state space variables :**
 
-* The input of the system is the source voltage $\displaystyle U$, 
-* The state variables of this circuit are : $\displaystyle i(t) and $\displaystyle v_c(t)$, beacuse these variables characterise the state of the system at each instant , considering we focuse on the capacitor (it is our choice). So, we can write:
+* The input of the system is the source voltage $U$, 
+* The state variables of this circuit are : $i(t)$ and $v_c(t)$, beacuse these variables characterise the state of the system at each instant , considering we focuse on the capacitor (it is our choice). So, we can write:
 
-$$X = [ \begin{matrix} i(t) \\\ v_c(t) \end{matrix} ]$$
+$$X = \begin{bmatrix} i(t) \\\ v_c(t) \end{bmatrix}$$
 
 Therefore, we get: 
 
