@@ -66,7 +66,10 @@ $$\boxed { X' = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 
 
 where  
 
-$$A = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 0\end{bmatrix}$$, $$X = \begin{bmatrix} i(t) \\\ {v_c(t)} \end{bmatrix}$$, $$B = \begin{bmatrix} -\frac{1}{L} \\\ {0} \end{bmatrix}$$, $$u = [U]$$
+$$A = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 0\end{bmatrix}$$  
+$$X = \begin{bmatrix} i(t) \\\ {v_c(t)} \end{bmatrix}$$ 
+$$B = \begin{bmatrix} -\frac{1}{L} \\\ {0} \end{bmatrix}$$ 
+$$u = [U]$$
 
 **Now let's consider {\displaystyle Y}:**
 
