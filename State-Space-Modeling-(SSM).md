@@ -44,3 +44,16 @@ $$X' = \begin{bmatrix} {di(t) \over dt}  \\\ {dv_v(t) \over dt} \end{bmatrix} $$
 * The parameters are $R$, $L$ and $C$,
 * The output is the voltage across the capacitor $v_c(t)$.
 
+The differential equations governing this circuit are:
+
+$(1) : U = R.i(t) + L{di(t) \over dt} + v_c(t)$
+
+$(2) : v_c(t) = \int {\frac{i(t)}{C} }.dt$
+
+
+
+From (1) we can write : ${di(t) \over dt} = -\frac{R}{L}.i(t) - \frac{v_c(t)}{L} + \frac{U}{L}$
+
+From (2) we can write : ${dv_c(t) \over dt} = \frac{i(t)}{C}$
+
+Then we get : $X' = \begin{bmatrix} -\frac{R}{L}.i(t) - \frac{v_c(t)}{L} + \frac{U}{L}  \\ {i(t) \over C} \end{bmatrix}$
