@@ -22,13 +22,13 @@ _**The code which simulates filters is always done with the State Space Modeling
 * y is the filter output,
 * x is the state variable (it is an intermediate variable defining the filter and used to from the characteristic system of the SSM approach)
 
-The system of équations for the Lead-lag filter is the following one:
+**The system of équations for the Lead-lag filter is the following one:**
 
 * $\displaystyle \frac{dx}{dt}=\frac{u - x}{\tau_2}$
 
 * $y=x+\frac{\tau_1}{\tau_2} \cdot (u-x)$
 
-See the [SSM page](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/State-Space-Modeling-(SSM)) for the demonstration.
+_See the [SSM page](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/State-Space-Modeling-(SSM)) for the demonstration._
 
 # Example of module LeadlagFilter.mo
 ```modelica
