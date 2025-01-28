@@ -8,14 +8,14 @@ Of course, the response is depending of the kind of filter used and its paramete
 
 ### 1. Step response
 
-A unit step signal, also called Heaviside, is defined by the following equation: $$u(t) = 0$$ if $$t$$ < $$t_0$$ else $$u(t) = 1$$
+A unit step signal, also called Heaviside, is defined by the following equation: $$u(t) = 0$$ if $$t$$ < $$t_0$$ $$u(t) = 1$$ otherwise.
 
 ![Unit step](https://github.com/user-attachments/assets/657eedbc-3b26-4e48-a793-c204705a4e08)
 
 Of course, it is possible to use a step with heigt different from 1. 
 Generally, $$t_0$$ = 0.
 
-The Laplace transform of a unit step starting at 0 is $$\frac{1}{s}$$. For a step of amplitude A, we have $$\frac{A}{s}$$
+The Laplace transform of a unit step starting at 0 is $$\displaystyle \frac{1}{s}$$. For a step of amplitude A, we have $$\displaystyle \frac{A}{s}$$
 
 ### 2. Impulse response (also called pulse response)
 
@@ -31,7 +31,7 @@ A ramp signal is a straight line with slope $$\alpha$$, for t > $$t_0$$ and zero
 ![Ramp](https://github.com/user-attachments/assets/185b2026-abcc-4d37-bf1f-094adfa8c6da)
 
 
-The Laplace transform of a ramp function starting at 0 is $$\frac{1}{2^2}$$
+The Laplace transform of a ramp function starting at 0 is $$\displaystyle \frac{1}{s^2}$$
 
 # Frequency analysis
 
