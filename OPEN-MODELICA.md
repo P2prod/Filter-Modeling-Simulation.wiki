@@ -30,6 +30,24 @@ The system of équations for the lead-lag filter is the following one:
 
 See the [SSM page](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/State-Space-Modeling-(SSM)) for the demonstration.
 
- 
+# Example of module lead-lag.mo
+```modelica
+block Lead_Lag_Basic
+  parameter Real T1 "Numerator time constant";
+  parameter Real T2 "Denominator time constant";
+protected
+  Real x;
+public
+  Modelica.Blocks.Interfaces.RealInput u annotation(
+    Placement(transformation(origin = {-120, 0}, extent = {{-20, -20}, {20, 20}}), iconTransformation(origin = {-113, -1}, extent = {{-13, -13}, {13, 13}})));
+  Modelica.Blocks.Interfaces.RealOutput y annotation(
+    Placement(transformation(origin = {110, 0}, extent = {{-10, -10}, {10, 10}}), iconTransformation(origin = {110, 0}, extent = {{-10, -10}, {10, 10}})));
+equation
+  der(x) = (u - x)/T2;
+  y = x + T1/T2*(u - x);
+  annotation(
+    Icon(graphics = {Rectangle(lineColor = {0, 0, 255}, fillColor = {213, 219, 255}, fillPattern = FillPattern.Solid, lineThickness = 0.5, extent = {{-100, 100}, {100, -100}}), Text(origin = {1, 16}, extent = {{-47, 12}, {47, -12}}, textString = "1 + T1 p"), Text(origin = {2, -12}, extent = {{-50, 12}, {50, -12}}, textString = "1 + T2 p"), Line(origin = {9, 0}, points = {{-43, 0}, {27, 0}}), Text(origin = {-83, 14}, extent = {{-17, 0}, {17, -26}}, textString = "u"), Text(origin = {82, 3}, extent = {{24, -11}, {-24, 11}}, textString = "y"), Text(origin = {-5, 120}, textColor = {0, 0, 255}, extent = {{-55, 18}, {55, -18}}, textString = "%name")}));
+end Lead_Lag_Basic;
+```
 
   
