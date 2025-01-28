@@ -27,7 +27,7 @@ _Remark: z-filters are not covered._
 * SIMULINK
 * [PYTHON](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/PYTHON)
 * [MATHEMATICA](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MATHEMATICA)
-* MAPLE
+* [MAPLE](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MAPLE)
 * LTSPICE
 * OPENMODELICA
 
