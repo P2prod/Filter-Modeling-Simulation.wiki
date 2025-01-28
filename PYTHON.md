@@ -8,7 +8,7 @@ These packages are :
 
 You will also need to load packages such as numpy and matplot.lib.
 
-The examples below, relating to the calculation and display of the index response of advance-delay filters, illustrate all this.
+The examples below, relating to the calculation and display of the step response of advance-delay filters, illustrate all this.
 # 1st example with seaborn and control.matlab packages
 ```python
 #-------------------------------------------------------------------------------
