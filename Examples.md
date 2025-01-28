@@ -37,3 +37,26 @@ plot(t,step);
 figure;
 plot(t,pulse);
 ```
+## 2nd example (variant)
+```scilab
+// Lead-lag filter step response with Transfer function
+
+clear all;
+clf();
+
+//Time conatants
+T1 = 10;
+T2 = 5;
+
+// Create the transfer function
+s = poly(0,'s')//define the polynome wit Laplas variable s
+h = syslin('c',(T1*s + 1)/(T2*s + 1))// Create the linear system
+
+// Plot the step fonction (and impulse)
+t = linspace(0,40,400);
+ys = csim('step',t,h);
+yp = csim('impulse',t,h);
+plot(t,ys);
+figure;
+plot(t,yp);
+```
