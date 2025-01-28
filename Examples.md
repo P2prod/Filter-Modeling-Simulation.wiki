@@ -16,8 +16,7 @@ SCILAB is free and open source software, very closevery similar to MATLAB. It is
 SCILAB is now developed, updated and maintained by DASSAULT SYTEMS. The version at the time of writing is SCILAB 2025.0. There is a community of users exchanging tips and tricks. SCILAB is also widely used in education because it is free. Like MATLAB, SCILAB has a graphical environment that allows you to create circuits using blocks or components (electrical, electronic, mechanical, thermal) and to simulate them. This environment is called XCOS and is the free counterpart to SIMULINK.
 
 ## 1st example with the transfer function
-```
-SCILAB
+```scilab
 // Lead-lag filter defined by its Transfer function 
 
 T1 = 10;//Lead time constant
