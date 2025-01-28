@@ -188,3 +188,7 @@ $$A=\begin{bmatrix} 0 & 1 \\\ -{1 \over L.C} & -{R \over L} \end{bmatrix}$$
 $$B=\begin{bmatrix} 0 \\\ {1 \over L.C} \end{bmatrix}$$ 
 $$C=\begin{bmatrix} 1 & 0 \\  \end{bmatrix}$$ 
 $$D=[0]$$
+
+# Below is a catalogue of the most common filters with their transfer function and the equations derived from the State Space Modelling approach in order to code them withn Modelica or other softwares:
+
+![image](https://github.com/user-attachments/assets/fdbab3eb-9a25-46fc-b297-2ec892c4f154)
