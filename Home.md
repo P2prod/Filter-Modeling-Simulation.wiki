@@ -21,8 +21,10 @@ _Remark: z-filters are not covered._
 
 * EXCEL
 * MATHCAD
-* SCILAB/ XCOS
-* MATLAB/ SIMULINK
+* [SCILAB](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/SCILAB)
+* XCOS
+* MATLAB
+* SIMULINK
 * PYTHON
 * MATHEMATICA
 * MAPLE
