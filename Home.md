@@ -23,7 +23,7 @@ _Remark: z-filters are not covered._
 * MATHCAD
 * [SCILAB](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/SCILAB)
 * XCOS
-* [MATLAB]'https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MATLAB)
+* [MATLAB](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MATLAB)
 * SIMULINK
 * [PYTHON](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/PYTHON)
 * MATHEMATICA
