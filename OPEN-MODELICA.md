@@ -33,8 +33,8 @@ See the [SSM page](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/Sta
 # Example of module lead-lag.mo
 ```modelica
 model LeadlagFilter
-  parameter Real T1=5.0;
-  parameter Real T2 = 10;
+  parameter Real T1 = 10.0;
+  parameter Real T2 = 5.0;
   Real u;
   Real x;
   Real y;
