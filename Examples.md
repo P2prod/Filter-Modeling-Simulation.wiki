@@ -11,4 +11,3 @@ The associated ode is the following one:
 
 
 
-
