@@ -29,5 +29,5 @@ _Remark: z-filters are not covered._
 * [MATHEMATICA](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MATHEMATICA)
 * [MAPLE](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MAPLE)
 * LTSPICE
-* OPENMODELICA
+* [OPENMODELICA](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/OPEN-MODELICA)
 
