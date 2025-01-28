@@ -14,6 +14,22 @@ The software is used by both the academic world (because it is free) and the ind
 
 _**The code which simulates filters is always done with the State Space Modeling Approach.**_
 
-Let's take the Lead-lag filter which is our demonstration filter:
+Let's take the lead-lag filter which is our demonstration filter:
 
-* this filter is 
+### This filter is modelled as follows using the SSM approach:
+
+* u is the filter input,
+* y is teh filter output,
+* x is the state variable (it is an intermediate variable defining the filter and used to from the characteristic system of the SSM approach)
+
+The system of équations for the lead-lag filter is the following one:
+
+$\displaystyle \frac{dx}{dt}=\frac{u - x}{\tau_2}$
+
+$y=x+\frac{\tau_1}{\tau_2} \cdot (u-x)$
+
+See the SSM page for the demonstration.
+
+ 
+
+  
