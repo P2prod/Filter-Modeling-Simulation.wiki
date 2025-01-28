@@ -152,7 +152,7 @@ plt.xlabel('time')
 plt.ylabel('y(t)')
 plt.show()
 ```
-# 5th example with State space Model approach with DymPy dsolve
+# 5th example with State space Model approach with SymPy dsolve
 ```python
 #-------------------------------------------------------------------------------
 # Name:        Solving symbolically Lead lag Filter with sympy dsolve
