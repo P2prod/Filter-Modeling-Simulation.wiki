@@ -1,9 +1,9 @@
-# SCILAB
+
 SCILAB is free and open source software, very closevery similar to MATLAB. It is used for numerical computation providing a powerful computing environment for engineering and scientific applications.
 
 SCILAB is now developed, updated and maintained by DASSAULT SYTEMS. The version at the time of writing is SCILAB 2025.0. There is a community of users exchanging tips and tricks. SCILAB is also widely used in education because it is free. Like MATLAB, SCILAB has a graphical environment that allows you to create circuits using blocks or components (electrical, electronic, mechanical, thermal) and to simulate them. This environment is called XCOS and is the free counterpart to SIMULINK.
 
-## 1st example with the transfer function
+# 1st example with the transfer function
 ```scilab
 // Lead-lag filter defined by its Transfer function 
 
@@ -25,7 +25,7 @@ plot(t,step);
 figure;
 plot(t,pulse);
 ```
-## 2nd example (variant)
+# 2nd example (variant)
 ```scilab
 // Lead-lag filter step response with Transfer function
 
@@ -49,7 +49,7 @@ figure;
 plot(t,yp);
 ```
 
-## 3rd example with the recurrence equations
+# 3rd example with the recurrence equations
 ```scilab
 // Lead-lag filter - recurrence equation
 // Warning : all suites begin from n = 1 in SCILAB and MATLAB
@@ -85,7 +85,7 @@ plot(y, '.-')
 xgrid();
 ```
 
-## 4th example with state space approach
+# 4th example with state space approach
 ```scilab
 // Lead lag filter Scilab State Space Modeling with syslin
  
