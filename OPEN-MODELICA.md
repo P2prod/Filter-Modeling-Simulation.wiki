@@ -45,4 +45,5 @@ equation
 end LeadlagFilter;
 ```
 
+![image](https://github.com/user-attachments/assets/d53cba6c-e1f7-4256-aef7-aaa764e01659)
   
