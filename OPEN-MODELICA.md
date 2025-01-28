@@ -11,3 +11,9 @@ Like SCILAB and MATLAB, OpenModelica has a graphical environment for creating an
 OpenModelica also has a community that actively pursues the development of the software, notably through a non-profit organisation.
 
 The software is used by both the academic world (because it is free) and the industrial sector, with major accounts such as EDF in France.
+
+_**The code which simulates filters is always done with the State Space Modeling Approach.**_
+
+Let's take the Lead-lag filter which is our demonstration filter:
+
+* this filter is 
