@@ -28,7 +28,7 @@ The system of équations for the lead-lag filter is the following one:
 
 * $y=x+\frac{\tau_1}{\tau_2} \cdot (u-x)$
 
-See the SSM page for the demonstration.
+See the [SSM page](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/State-Space-Modeling-(SSM)) for the demonstration.
 
  
 
