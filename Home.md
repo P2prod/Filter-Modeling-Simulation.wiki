@@ -20,7 +20,7 @@ _Remark: z-filters are not covered._
 ## [Examples](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/Examples) are given with the following software tools :
 
 * EXCEL
-* MATHCAD
+* [MATHCAD](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MATHCAD)
 * [SCILAB](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/SCILAB)
 * XCOS
 * [MATLAB](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MATLAB)
