@@ -19,6 +19,7 @@ _Remark: z-filters are not covered._
 
 * EXCEL
 * MATHCAD
+* SCILAB/ XCOS
 * MATLAB/ SIMULINK
 * PYTHON
 * MATHEMATICA
