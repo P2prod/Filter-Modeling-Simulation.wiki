@@ -14,9 +14,9 @@ The software is used by both the academic world (because it is free) and the ind
 
 _**The code which simulates filters is always done with the State Space Modeling Approach.**_
 
-Let's take the lead-lag filter which is our demonstration filter:
+### Let's take the lead-lag filter which is our demonstration filter:
 
-### This filter is modelled as follows using the SSM approach:
+**This filter is modelled as follows using the SSM approach:**
 
 * u is the filter input,
 * y is the filter output,
