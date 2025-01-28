@@ -22,7 +22,7 @@ Let's take the lead-lag filter which is our demonstration filter:
 * y is the filter output,
 * x is the state variable (it is an intermediate variable defining the filter and used to from the characteristic system of the SSM approach)
 
-The system of équations for the lead-lag filter is the following one:
+The system of équations for the Lead-lag filter is the following one:
 
 * $\displaystyle \frac{dx}{dt}=\frac{u - x}{\tau_2}$
 
@@ -30,7 +30,7 @@ The system of équations for the lead-lag filter is the following one:
 
 See the [SSM page](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/State-Space-Modeling-(SSM)) for the demonstration.
 
-# Example of module lead-lag.mo
+# Example of module LeadlagFilter.mo
 ```modelica
 model LeadlagFilter
   parameter Real T1 = 10.0;
