@@ -28,6 +28,6 @@ _Remark: z-filters are not covered._
 * [PYTHON](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/PYTHON)
 * [MATHEMATICA](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MATHEMATICA)
 * [MAPLE](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MAPLE)
-* LTSPICE
+* [LTSPICE](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/LTSpice)
 * [OPENMODELICA](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/OPEN-MODELICA)
 
