@@ -15,6 +15,7 @@ _Remark: z-filters are not covered._
 * [State Space Modeling (SSM)](https://github.com/P2prod/Filter-Modelisation-Simulation/wiki/State-Space-Modeling-(SSM))
 * [Recurrence equations approach](https://github.com/P2prod/Filter-Modelisation-Simulation/wiki/Recurrence-equations-approach)
 * [Simulation principles](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/Simulation-principles)
+* [Examples](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/Examples)
  
 ## Examples are given with the following software tools :
 
