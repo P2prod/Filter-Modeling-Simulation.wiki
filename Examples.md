@@ -106,3 +106,7 @@ There are many ways of solving the problem of the step unit response of the 2nd 
 I'll give a few examples below.
 
 ### Second order high pass filter
+The principle used to validate the filter is as follows:
+
+![image](https://github.com/user-attachments/assets/16171906-be47-4233-b899-81376436ffd6)
+
