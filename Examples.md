@@ -83,6 +83,33 @@ To be more precise, the second derivative of a Heaviside function (i.e. a unit s
 
 $\displaystyle \frac{d^2Heaviside(t)}{dt^2} = \frac{dDirac(t)}{dt}$
 
+For example, some symbolic solvers ‘understand’ what a step is and are capable of handling Dirac functions and their derivatives. If you're working with more basic software, you have to get round this and use an approximate function of the right-hand member. Numerical results are obtained with an accuracy of the order of 1E-5. These approximations use mathematical functions that are continuous and derivable at all points but which behave like u‘(t), i.e. Dirac(t)’.
+
+**Example of approximation function:**
+
+The Lorentz-Cauchy function is a good candidate:
+
+$f_lc(t) = \frac{\epsilon}{t^2+{\epsilon}^2}$
+
+with $\epsilon = 100$, we obtain a maximum error of 5E-5. The curve below is the difference between the theoretical function and the approximate function.
+
+![image](https://github.com/user-attachments/assets/4fff9c61-ff89-4431-ab97-1ef9f6bf24b8)
+
+In concrete terms, we apply this function to u(t) in the following ode:
+
+$𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=T^{2} \cdotp \cfrac{d^{2}u( t)}{dt^{2}}$
+
+$𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=T^{2} \cdotp \cfrac{d^{2}flc( t)}{dt^{2}}$
+
+$𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=T^{2} \cdotp \cfrac{d^{2}\frac{\epsilon}{t^2+{\epsilon}^2}}{dt^{2}}$
+
+$𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=-T^{2} \cdotp \cfrac{2 \cdotp \epsilon \cdotp t}{({t^2+{\epsilon}^2})^{2}}$
+
+Then, any code solver is capable of solving the correct result.
+
+Remark: we obtain the same numerical result with the gaussian function $\frac{1}{\epsilon \cdot \sqrt{\pi}} \cdot e^{- \frac{t^2}{\epsilon}}$ with $\epsilon = 100$
+
+
 ## Examples
 ### Second order low pass filter
 [Second order low pass filter](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/2nd-order-low-pass-filter)
