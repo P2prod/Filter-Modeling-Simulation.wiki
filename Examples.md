@@ -70,7 +70,7 @@ U is the input: a unit step also called heaviside.
 
 Y is the output.
 
-$\displaystyle \frac{p^2}{p^2+2\cdot z\cdot ω\cdot s+ω^p}$
+$\displaystyle \frac{p^2}{p^2+2\cdot z\cdot ω\cdot s+ω^2}$
 because : $\tau = \frac{1}{\omega}$  where <math>\omega</math> is natural pulsation.
 
 The corresponding ode (ordinary differential equation) is the following one:
