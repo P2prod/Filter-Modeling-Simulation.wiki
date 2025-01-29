@@ -81,4 +81,4 @@ As we can see, there is a difficulty that does not exist with the second-order l
 
 To be more precise, the second derivative of a Heaviside function (i.e. a unit step) is the first derivative of a Dirac(t) function:
 
-$\displaystyle {d^2 Heaviside(t)}\over\{dt^2}}={d Dirac(t)}\over\{dt}$
+$\displaystyle {d^2 Heaviside(t)}\over\{dt^2}={d Dirac(t)}\over\{dt}$
