@@ -52,3 +52,104 @@ The curve is the following one:
 The initial value is 1 and the initial slope is $-2 \cdot \frac{z}{t}$.
 These values are used in the following calculations. They are intrinsically linked to the filter itself when the input is a unit step.
 
+# Examples of code for symbolically calculating the unit step characteristic response of a second-order high-pass filter
+## MATLAB
+### Use of Inverse Laplace instruction:
+```matlab
+% Filtre passe-haut d'ordre 2 : réponse indicielle avec inverse laplace
+clear all
+syms t s T z
+
+% inverse laplace 
+transfer_function = (T^2*s^2)/(T^2*s^2 + 2*z*T*s+1)
+unit_step = (1/s)
+R = transfer_function*unit_step
+r = ilaplace(R,s,t)
+
+% Matlab donne r = exp(-(t*z)/T)*(cosh((t*(z^2 - 1)^(1/2))/T) - (z*sinh((t*(z^2 - 1)^(1/2))/T))/(z^2 - 1)^(1/2))
+
+% Plot de r
+z = 0.5; T = 1.5;% on définit z et T
+
+t = linspace(0,30,100);
+y = exp(-(t*z)/T).*(cosh((t*(z^2 - 1)^(1/2))/T) - (z.*sinh((t*(z^2 - 1)^(1/2))/T))/(z^2 - 1)^(1/2))% Remarque: .* pour multiplier des vecteurs
+
+plot(t, y, 'LineWidth', 2)
+title('Réponse indicielle d''un filtre passe-haut d''ordre 2')
+xlabel('Temps t')
+ylabel('y(t)')
+grid on
+```
+### Use of dsolve instruction (symbolic resolution):
+```matlab
+% Second_order_hi_pass_filter_step_response_with_dsolve_symb
+%--------------------------------------------------------------
+clear all
+
+% Paramètres
+% Constante de temps T
+% Coefficient d'amortissement z
+
+% Équation différentielle
+syms y(t) u(t) T z
+
+assume(t > 0) % obligatoire sinon le clacul est impossible
+u(t) = heaviside(t);
+
+Dy = diff(y);
+
+ode = T^2*diff(y, t, 2) + 2*z*T*diff(y, t) + y == T^2*diff(u, t, 2);
+
+% Conditions initiales imposées par la structure intrinsèque du filtre
+cond1 = y(0) == 1;
+cond2 = Dy(0) == -2*z/T;
+
+% Résolution
+hold on
+sol = dsolve(ode, cond1, cond2);
+disp(sol)
+```
+The returned function is given below (another form but mathematically equivalent to the previous one):
+
+$\displaystyle y(t)=\frac{e^{-\frac{t \left( z + \sqrt{(z - 1)(z + 1)} \right)}{T}} \left( z + \sqrt{(z - 1)(z + 1)} \right)}{2 \sqrt{(z - 1)(z + 1)}} 
+- \frac{e^{-\frac{t \left( z - \sqrt{(z - 1)(z + 1)} \right)}{T}} \left( z - \sqrt{(z - 1)(z + 1)} \right)}{2 \sqrt{(z - 1)(z + 1)}}$
+
+**Numeric application**
+
+If we want to have the simplified function with the numerical values of T=1.5 and z=0.5 (and the intrinsic init conds), we have to run the following:
+
+```matlab
+% Second_order_hi_pass_filter_step_response_with_dsolve
+clear all
+% Paramètres
+T = 1.5; % Constante de temps
+z = 0.5; % Coefficient d'amortissement
+
+% Équation différentielle
+syms y(t) u(t)
+
+assume(t > 0)
+u(t) = heaviside(t);
+
+Dy = diff(y);
+
+ode = T^2*diff(y, t, 2) + 2*z*T*diff(y, t) + y == T^2*diff(u, t, 2);
+
+% Conditions initiales
+cond1 = y(0) == 1;
+cond2 = Dy(0) == -2*z/T;
+
+% Résolution
+hold on
+sol = dsolve(ode, cond1, cond2);
+disp(sol)
+
+% Plot
+fplot (heaviside (t), [0, 30])
+fplot(sol, [0, 30])
+grid on
+```
+
+The returned function is (numeric application):
+
+$\displaystyle  y(t)=\frac{e^{-\frac{t}{3}} \left( 3 \cos\left(\frac{\sqrt{3} \, t}{3}\right) - \sqrt{3} \sin\left(\frac{\sqrt{3} \, t}{3}\right) \right)}{3}$
