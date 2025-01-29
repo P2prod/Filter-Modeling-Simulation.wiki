@@ -111,8 +111,9 @@ disp(sol)
 ```
 The returned function is given below (another form but mathematically equivalent to the previous one):
 
-$\displaystyle y(t)=\frac{e^{-\frac{t \left( z + \sqrt{(z - 1)(z + 1)} \right)}{T}} \left( z + \sqrt{(z - 1)(z + 1)} \right)}{2 \sqrt{(z - 1)(z + 1)}} 
-- \frac{e^{-\frac{t \left( z - \sqrt{(z - 1)(z + 1)} \right)}{T}} \left( z - \sqrt{(z - 1)(z + 1)} \right)}{2 \sqrt{(z - 1)(z + 1)}}$
+$\displaystyle y(t)=\frac{e^{-\frac{t \left( z + \sqrt{(z - 1)(z + 1)} \right)}{T}} \left( z + \sqrt{(z - 1)(z + 1)} \right)}{2 \sqrt{(z - 1)(z + 1)}}
+-\frac{e^{-\frac{t \left( z - \sqrt{(z - 1)(z + 1)} \right)}{T}} \left( z - \sqrt{(z - 1)(z + 1)} \right)}{2 \sqrt{(z - 1)(z + 1)}}$
+
 
 **Numeric application**
 
