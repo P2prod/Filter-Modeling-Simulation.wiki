@@ -49,6 +49,6 @@ The curve is the following one:
 
 ![image](https://github.com/user-attachments/assets/13abb17b-5680-4012-aa65-cf38f5fe0ad1)
 
-The initial value is 1 and the initial slope is $ -2\frac{z}{t}$.
+The initial value is 1 and the initial slope is $-2 \cdot \frac{z}{t}$.
 These values are used in the following calculations. They are intrinsically linked to the filter itself when the input is a unit step.
 
