@@ -394,6 +394,32 @@ data.to_excel(filename, index=False)
 print(f"Les données ont été exportées vers {filename}")
 ```
 
+**A word about the state space modeling apprspace modeling approach (SSM)**
+
+This approach is widely used in control system modelisation and simulation in industry.
+
+I will give a very short example of code appling SSM in a simplified way throuh OpenModelica simultator with the following code:
+
+```modelica
+model SecondOrderLoPassFilter
+  parameter Real K=1.0;
+  parameter Real T=5.0;
+  parameter Real z = 0.5;
+  Real u;
+  Real x1;
+  Real x2;
+  Real y;
+equation
+  u=1.0;
+  der(x1) = x2;
+  der(x2) = -(1/T^2)*x1 - (2*z/T)*x2 + (K/T^2)*u;
+  y = x1;
+end SecondOrderLoPassFilter;
+```
+
+Admire the compactness of this code!
+
+OpenModelica is a powerfull opensource multi-physics simullator, where it is possible to developp its own codes and functional blocks
 
 
 ### Second order high pass filter
