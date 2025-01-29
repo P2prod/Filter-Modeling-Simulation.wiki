@@ -32,6 +32,10 @@ There are 3 ways to model a filter in LTSpice
 3. By using behavioural source (with this 3rd option, it is also possible to solve ODEs)
 
 # Examples
+## Using components
+![image](https://github.com/user-attachments/assets/a4f6a595-7ed8-4dae-b936-1b01f0380a32)
+
+
 ## Using Laplace Transform
 ![image](https://github.com/user-attachments/assets/cf94c158-d6ca-460e-b799-189a25785e9e)
 
