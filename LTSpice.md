@@ -39,7 +39,10 @@ There are 3 ways to model a filter in LTSpice
 ## Using Laplace Transform
 ![image](https://github.com/user-attachments/assets/9222cc16-ef88-4d4f-beeb-9130f0c2712d)
 
+## Using ODE:   $K1.y"(t) + K2.y'(t) + K3.y(t) = F(t)$
+F(t) is the unit step, y(t) is the output, K1, K2 and K3 are the coefficients of the 2nd order low pass filter.
 
+![image](https://github.com/user-attachments/assets/474763c2-079d-43f8-9b45-9a4be45ea9bd)
 
 
 
