@@ -293,6 +293,108 @@ writetable(data_table, filename);
 % Afficher un message de confirmation
 disp(['Les données ont été exportées vers ' filename]);
 ```
+Here's an example of code used by SCILAB:
+
+```scilab
+// Réponse indicielle filtre passe-bas d'ordre 2
+clear all;
+// Déclaration des paramètres
+T_value = 1.5;  // Constante T
+z_value = 0.5;  // Facteur d'amortissement z
+
+// Définition de l'équation différentielle
+// T^2*y''(t) + 2*z*T*y'(t) + y(t) = 1
+// y' = v, T^2 * v' = 1 - 2*z*T*v - y
+function dydt = lowpass_dynamics(t, y)
+    // y(1) = y(t), y(2) = y'(t)
+    dydt = [y(2); (1 - 2*z_value*T_value*y(2) - y(1)) / T_value^2];
+endfunction
+
+// Conditions initiales : y(0) = 0 et y'(0) = 0
+initial_conditions = [0; 0];  // Vecteur colonne pour y(0) et y'(0)
+
+// Plage de temps pour la simulation
+t_range = linspace(0, 30, 300);  // Génère 300 points entre 0 et 30
+t0 = 0;
+// Résolution de l'EDO avec ode()
+solution = ode(initial_conditions,t0, t_range, lowpass_dynamics);  // Appel correct à ode()
+
+// Extraction des résultats
+t_values = t_range;          // Vecteur colonne des temps
+y_values = solution(1, :);    // Première colonne : y(t)
+
+// Tracé de la réponse indicielle
+clf;
+plot(t_values, y_values, 'LineWidth', 2);
+title('Réponse indicielle du filtre passe-bas d''ordre 2');
+xlabel('Temps (t)');
+ylabel('Amplitude');
+legend(['Réponse: T=' + string(T_value) + ', z=' + string(z_value)]);
+```
+Here's an example of code used by Python:
+
+```python
+# Equation différentielle filtre passe-bas d'ordre 2 avec scipy
+
+import numpy as np
+from scipy.integrate import solve_ivp
+import matplotlib.pyplot as plt
+import pandas as pd
+
+# Déclaration des paramètres
+T_value = 1.5  # Valeur de T
+z_value = 0.5  # Valeur de z
+
+# Fonction représentant le système d'équations différentielles
+def lowpass_ode(t, yv):
+    dy = yv[1]
+    dv = (1 - 2 * z_value * T_value * yv[1] - yv[0]) / T_value**2
+    return [dy, dv]
+
+# Conditions initiales
+y0 = [0, 0]  # y(0) = 0, y'(0) = 0
+
+# Plage de temps pour la résolution
+t_span = (0, 30)
+t_eval = np.linspace(t_span[0], t_span[1], 300)  # Points pour échantillonnage de la solution
+
+# Résolution de l'EDO avec solve_ivp
+solution = solve_ivp(lowpass_ode, t_span, y0, t_eval=t_eval, method='RK45')
+
+t_values = solution.t
+y_values = solution.y[0]  # Extraire y(t)
+
+# Tracé de la réponse indicielle
+plt.figure()
+plt.plot(t_values, y_values, linewidth=2)
+plt.title("Réponse indicielle du filtre passe-bas d'ordre 2")
+plt.xlabel("Temps (t)")
+plt.ylabel("Amplitude")
+plt.grid()
+plt.legend([f"Réponse: T={T_value}, z={z_value}"])
+plt.show()
+
+# Export dans un fichier csv (sans module supplémentaire : data.to_csv est natif)
+data = pd.DataFrame({"Temps (t)": t_values, "Amplitude (y)": y_values})
+filename = "2nd_order_lo_pass_filter_step_response_data_ode_45.csv"
+data.to_csv(filename, index=False)
+
+
+# Afficher un message de confirmation
+print(f"Les données ont été exportées vers {filename}")
+
+
+# Exporter les données vers Excel en xls
+# data.to_excel nécessite le module openpyxl
+data = pd.DataFrame({"Temps (t)": t_values, "Amplitude (y)": y_values})
+filename = 'C:/Users/pplassard/Documents/Python_Files/2nd_order_lo_pass_filter_step_response_data_ode_45.xlsx'
+data.to_excel(filename, index=False)
+
+# Afficher un message de confirmation
+print(f"Les données ont été exportées vers {filename}")
+```
+
+
 
 ### Second order high pass filter
 The principle used to validate the filter is as follows:
