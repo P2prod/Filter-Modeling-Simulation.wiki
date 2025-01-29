@@ -107,7 +107,7 @@ $𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=-T^{2} \cd
 
 Then, any code solver is capable of solving the correct result.
 
-Remark: we obtain the same numerical result with the gaussian function $\frac{1}{\epsilon \cdot \sqrt{\pi}} \cdot e^{- \frac{t^2}{\epsilon}}$ with $\epsilon = 100$
+Remark: we obtain the same numerical result with the gaussian function $\displaystyle \frac{1}{\epsilon \cdot \sqrt{\pi}} \cdot e^{- \frac{t^2}{\epsilon}}$ with $\epsilon = 100$
 
 
 ## Examples
