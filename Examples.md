@@ -83,7 +83,7 @@ To be more precise, the second derivative of a Heaviside function (i.e. a unit s
 
 $\displaystyle \frac{d^2Heaviside(t)}{dt^2} = \frac{dDirac(t)}{dt}$
 
-For example, some symbolic solvers ‘understand’ what a step is and are capable of handling Dirac functions and their derivatives. If you're working with more basic software, you have to get round this and use an approximate function of the right-hand member. Numerical results are obtained with an accuracy of the order of 1E-5. These approximations use mathematical functions that are continuous and derivable at all points but which behave like u‘(t), i.e. Dirac(t)’.
+For example, some symbolic solvers ‘understand’ what a step is and are capable of handling Dirac functions and their derivatives. If you're working with more basic software, you have to get round this and use an approximate function of the right-hand member. Numerical results are obtained with an accuracy of the order of 1E-5. These approximations use mathematical functions that are continuous and derivable at all points but which behave like u"(t), i.e. Dirac’(t).
 
 **Example of approximation function:**
 
