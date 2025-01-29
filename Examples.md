@@ -172,12 +172,6 @@ plt.grid(True)
 plt.legend()
 plt.show()
 ```
-
-### Second order high pass filter
-The principle used to validate the filter is as follows:
-
-![image](https://github.com/user-attachments/assets/16171906-be47-4233-b899-81376436ffd6)
-
 It is possible to obtain the information using a numerical sover such as Runge-Kutta ode 45, which involves converting the second-order differential equation into a system of two first-order equations. This will be necessary, for example, if you are using a simulator which does not have a symbolic solver like Scilab for example. The different step of this conversion are given below:
 
 **_Initial differential equation_**
@@ -242,4 +236,11 @@ $y(0)=0,\ \ v(0)=\frac{dy(0)}{dt} =0$
 In Matlab, this is translated into the following definition of the ode function:
 
 `ode = @(t, yv) [yv(2); (1 - 2*z_value*T_value*yv(2) - yv(1)) / T_value^2];`
+
+### Second order high pass filter
+The principle used to validate the filter is as follows:
+
+![image](https://github.com/user-attachments/assets/16171906-be47-4233-b899-81376436ffd6)
+
+
 
