@@ -21,3 +21,5 @@ $\displaystyle \tau_1 \cdot {dy(t) \over dt} + 1 =\tau_2 \cdot {du(t) \over dt} 
 * [MAPLE](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MAPLE)
 * [LTSPICE](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/LTSpice)
 * [OPENMODELICA](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/OPEN-MODELICA)
+
+# Special case of 2nd order filter
