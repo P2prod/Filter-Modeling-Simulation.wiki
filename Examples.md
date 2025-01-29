@@ -84,4 +84,25 @@ To be more precise, the second derivative of a Heaviside function (i.e. a unit s
 $\displaystyle \frac{d^2Heaviside(t)}{dt^2} = \frac{dDirac(t)}{dt}$
 
 ## Examples
+### Second order low pass filter
+The principle used to validate the filter is as follows:
 
+![image](https://github.com/user-attachments/assets/5b0460be-ed30-4495-93b6-d20b07498e9d)
+
+There are many ways of solving the problem of the step unit response of the 2nd order high-pass filter, including the following:
+
+- calculation of the theoretical function using the inverse Laplace transform,
+
+- calculating the theoretical function by solving the ode symbolically,
+
+- numerical calculation using Kutta range solvers,
+
+- using specialised software such as Simulink or Xcos,
+
+- use of Excel with recurrence equations
+
+- ...
+
+I'll give a few examples below.
+
+### Second order high pass filter
