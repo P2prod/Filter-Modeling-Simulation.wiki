@@ -56,3 +56,29 @@ The input can be set to 1 because t is assumed to be > 0. This greatly simplifie
 So, we get the definitive transfer function for a 2nd-order low pass filter:
 
 $\displaystyle 𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=1$
+
+### Second order high pass filter
+The transfer function of the second order high pass filter is the following one:
+
+$\displaystyle \frac{Y( p)}{U( p)} = \frac{\tau ^{2} \cdotp p^{2}}{\tau ^{2} \cdotp p^{2} +2\cdotp z\cdotp \tau \cdotp p+1}$ 
+
+where p is the Laplace operator. The Laplace variable is also called s. Both are used interchangeably in this article.
+
+$\tau$ is the time constant of the filter and z is its damping coefficient.
+
+U is the input: a unit step also called heaviside.
+
+Y is the output.
+
+$\displaystyle \frac{p^2}{p^2+2\cdot z\cdot ω\cdot s+ω^p}$
+because : $\tau = \frac{1}{\omega}$  where <math>\omega</math> is natural pulsation.
+
+The corresponding ode (ordinary differential equation) is the following one:
+
+$\displaystyle 𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=T^{2} \cdotp \cfrac{d^{2}u( t)}{dt^{2}}$
+
+As we can see, there is a difficulty that does not exist with the second-order low-pass filter: the term on the right is the second derivative of the filter input. As this input is a unit step (heavisise function), it is discontinuous and this will cause problems in the calculations. Fortunately, there are ways of getting round them, more or less elegantly. 
+
+To be more precise, the second derivative of a Heaviside function (i.e. a unit step) is the first derivative of a Dirac(t) function:
+
+$\displaystyle {d^2 Heaviside(t)\over\{dt^2}}={d Dirac(t)\over\{dt}$
