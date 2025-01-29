@@ -27,6 +27,7 @@ L'équation différentielle du filtre passe-bas d'ordre 2 est donnée par :
 $T^{2} \cdot \frac{d^{2} y(t)}{dt^{2}} +2zT\cdot \frac{dy(t)}{dt} +y(t)=1$
 
 **_Transformation en système d'équations du premier ordre_**
+
 Pour résoudre numériquement cette équation, nous la transformons en un système d'équations différentielles du premier ordre.
 
 En posant: 
@@ -48,6 +49,7 @@ on obtient :
 $\frac{dv(t)}{dt} =\frac{1-2zT\cdot v(t)-y(t)}{T^{2}}$
 
 **_Système sous forme vectorielle_**
+
 Nous pouvons écrire ce système sous forme vectorielle en introduisant le vecteur d'état suivant :
 
 $$
