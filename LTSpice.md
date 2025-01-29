@@ -1,3 +1,4 @@
+# Introduction
 LTSpice is the Linear Technology customized version of Spice. 
 There are a lot of Spice versions such as PSpice or NGSpice.
 
@@ -17,9 +18,18 @@ Applications:
 Key Features of SPICE:
 * Circuit Simulation: SPICE can simulate a wide range of circuits, including analog, digital, and mixed-signal circuits.
 * Modeling Components: It supports a variety of electronic components such as resistors, capacitors, inductors, diodes, transistors (BJTs, MOSFETs), and more.
-* AC/DC Analysis:
 * AC Analysis: Frequency response of the circuit.
 * DC Analysis: Steady-state behavior of circuits under constant input conditions.
 * Transient Analysis: Time-domain simulation to study how circuits respond to time-varying inputs or initial conditions.
 * Noise Analysis: Evaluates the noise performance of circuits.
 * Parameterized Simulation: Allows parameter sweeps to study circuit performance over a range of values.
+
+# Filter modelling using LTSpice
+There are 3 ways to model a filter in LTSpice
+
+1. By drawing the circuit with its compenents (R, L, C, Opamps, ...)
+2. By using Laplace transform with embedded tool
+3. By using behavioural source (with this 3rd option, it is also possible to solve ODEs)
+
+
+
