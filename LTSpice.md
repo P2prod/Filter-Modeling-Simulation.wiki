@@ -27,9 +27,11 @@ Key Features of SPICE:
 # Filter modelling using LTSpice
 There are 3 ways to model a filter in LTSpice
 
-1. By drawing the circuit with its compenents (R, L, C, Opamps, ...)
+1. By drawing the circuit with its components (R, L, C, Opamps, ...)
 2. By using Laplace transform with embedded tool
 3. By using behavioural source (with this 3rd option, it is also possible to solve ODEs)
 
+# Examples
+## Using Laplace Transform
 
 
