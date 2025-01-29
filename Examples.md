@@ -178,3 +178,6 @@ The principle used to validate the filter is as follows:
 
 ![image](https://github.com/user-attachments/assets/16171906-be47-4233-b899-81376436ffd6)
 
+It is possible to obtain the information using a numerical sover such as Runge-Kutta ode 45, which involves converting the second-order differential equation into a system of two first-order equations. This will be necessary, for example, if you are using a simulator which does not have a symbolic solver like Scilab for example. The different step of this conversion are given below:
+
+
