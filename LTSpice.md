@@ -43,7 +43,8 @@ There are 3 ways to model a filter in LTSpice
 F(t) is the unit step, y(t) is the output, K1, K2 and K3 are the coefficients of the 2nd order low pass filter.
 B1, B2 and B3 are behavioural voltage sources.
 
-![image](https://github.com/user-attachments/assets/f8c141f2-1d2e-47f1-a1a4-71b2a815b731)
+![image](https://github.com/user-attachments/assets/f38adc81-ea7f-4624-ac9a-acbac93cd77a)
+
 
 ![image](https://github.com/user-attachments/assets/e1a92133-7bc9-40a3-b09e-23e05f2102b6)
 
