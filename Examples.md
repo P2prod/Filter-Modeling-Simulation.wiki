@@ -113,7 +113,65 @@ Simplification with z = 0.5 and T = 1.5 s :
 
 $\displaystyle y(t) = 1.0 - 0.577 \cdot e^{-0.333 t} \cdot \sin{\left( 0.577 t \right)} - 1.0 \cdot e^{-0.333 t} \cdot \cos{\left( 0.577 t \right)}$
 
-This function was obtained by inverse Laplace transformation. A lot of softwares are capable to do that (Python with SymPy, Matlab, Mathematica for example).
+This function was obtained by inverse Laplace transformation. A lot of softwares are capable to do that (Python with SymPy, Matlab, Mathematica for example). The plot for T = 1.5s and z = 0.5 is given below:
+
+![image](https://github.com/user-attachments/assets/26293078-8f86-4e10-9fcd-d1c2c68cbac6)
+
+The initial value is 0 and the initial slope is 0. These values are used in the following calculations. They are intrinsically linked to the filter itself when the input is a unit step.
+
+The code to get the theoterical function and this plot is given below in Python with Sympy:
+
+```python
+#-------------------------------------------------------------------------------
+# Name:        2nd-order-low-pass filter unit step response with inverse_laplace sympy
+# Purpose:
+#
+# Author:      Pascal
+#-------------------------------------------------------------------------------
+from sympy import *
+s = symbols('s')
+t, T, z = symbols('t T z', positive = True)
+step = (1/(T**2*s**2 + 2*z*T*s + 1))*(1/s)
+pulse = 1/(T**2*s**2 + 2*z*T*s + 1)
+il_step = inverse_laplace_transform(step, s, t)
+print("step = ",il_step)
+il_pulse = inverse_laplace_transform(pulse, s, t)
+print("pulse = ",il_pulse)
+
+# Application numérique
+from numpy import *
+T = 1.5
+z = 0.5
+K = 1
+
+
+# expression simplifiée des fonctions pour les valeurs numérique de T et z
+step_simpl = (1/(T**2*s**2 + 2*z*T*s + 1))*(1/s)
+pulse_simpl = 1/(T**2*s**2 + 2*z*T*s + 1)
+
+il_step_simpl = inverse_laplace_transform(step_simpl, s, t)
+print("step simplifiée = ", il_step_simpl)
+il_pulse_simpl = inverse_laplace_transform(pulse_simpl, s, t)
+print("pulse simplifiée = ",il_pulse_simpl)
+
+# Tracé des résultats
+import matplotlib.pyplot as plt
+
+plt.figure(figsize=(10, 6))
+t = linspace(0,30,200)
+# y_step = -z*exp(-t*z/T)*sin(t*sqrt(1 - z**2)/T)/sqrt(1 - z**2) + 1 - exp(-t*z/T)*cos(t*sqrt(1 - z)*sqrt(z + 1)/T)
+y_step = 1.0 - 0.577350269189626*exp(-0.333333333333333*t)*sin(0.577350269189626*t) - 1.0*exp(-0.333333333333333*t)*cos(0.577350269189626*t)
+y_pulse = exp(-t*z/T)*sin(t*sqrt(1 - z**2)/T)/(T*sqrt(1 - z**2))
+plt.plot(t,y_step, label='Step response')
+# plt.plot(t,y_pulse, label='Impulse response')
+plt.xlabel("t (s)")
+plt.ylabel("y(t)")
+plt.title("2nd-order-low-pass filter unit step response for T = 1.5 and z = 0.5")
+# plt.title("Réponse indicielle et impulsionnelle d'un filtre passe-bas du second ordre")
+plt.grid(True)
+plt.legend()
+plt.show()
+```
 
 ### Second order high pass filter
 The principle used to validate the filter is as follows:
