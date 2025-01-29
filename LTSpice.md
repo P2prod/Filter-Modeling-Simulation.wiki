@@ -15,6 +15,8 @@ Applications:
 * Education: Students use SPICE to learn about circuit behavior and analysis.
 * Research and Development: SPICE is a tool for developing new electronic devices and systems.
 
+![image](https://github.com/user-attachments/assets/cf94c158-d6ca-460e-b799-189a25785e9e)
+
 Key Features of SPICE:
 * Circuit Simulation: SPICE can simulate a wide range of circuits, including analog, digital, and mixed-signal circuits.
 * Modeling Components: It supports a variety of electronic components such as resistors, capacitors, inductors, diodes, transistors (BJTs, MOSFETs), and more.
