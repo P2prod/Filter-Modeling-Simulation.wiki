@@ -241,6 +241,58 @@ In Matlab, this is translated into the following definition of the ode function:
 `ode = @(t, yv) [yv(2); (1 - 2*z_value*T_value*yv(2) - yv(1)) / T_value^2];`
 
 ***
+Here's an example of code used by MATLAB:
+
+```matlab
+% Equation différentielle pour un filtre passe-bas d'ordre 2 avec ode45
+
+% Déclaration des paramètres
+T_value = 1.5;  % Valeur de T
+z_value = 0.5;  % Valeur de z
+
+% Définition de l'équation différentielle (en termes de dérivées premières)
+% T^2*y''(t) + 2*z*T*y'(t) + y(t) = 1
+% y' = v, T^2 * v' = 1 - 2*z*T*v - y
+
+% Fonction représentant le système d'équations différentielles
+ode = @(t, yv) [yv(2); (1 - 2*z_value*T_value*yv(2) - yv(1)) / T_value^2];
+
+% Conditions initiales : y(0) = 0 et y'(0) = 0
+initial_conditions = [0; 0];  % Utilisation de la pente calculée
+% Cf. "Filtre_passe_bas_ordre_2_Calcul_de_dydt_en_0.m" pour le calcul
+
+% Résolution de l'EDO avec ode45
+[t_values, yv_values] = ode45(ode, [0 30], initial_conditions);
+
+% Extraire la solution y(t) (la première composante de yv_values)
+y_values = yv_values(:, 1);
+
+% Tracé de la réponse indicielle
+figure;
+plot(t_values, y_values, 'LineWidth', 2);
+title('Réponse indicielle du filtre passe-bas d''ordre 2');
+xlabel('Temps (t)');
+ylabel('Amplitude');
+grid on;
+legend(['Réponse: T=' num2str(T_value) ', z=' num2str(z_value)]);
+
+% Code Matlab pour exporter les données vers Excel :
+% ------------------------------------------------
+% Extraire la solution y(t) (la première composante de yv_values)
+y_values = yv_values(:, 1);
+
+% Créer un tableau avec les données
+data_table = table(t_values, y_values);
+
+% Nom du fichier Excel
+filename = '2nd_order_lo_pass_filter_step_response_data_ode_45.xlsx';
+
+% Exporter les données dans le fichier Excel
+writetable(data_table, filename);
+
+% Afficher un message de confirmation
+disp(['Les données ont été exportées vers ' filename]);
+```
 
 ### Second order high pass filter
 The principle used to validate the filter is as follows:
