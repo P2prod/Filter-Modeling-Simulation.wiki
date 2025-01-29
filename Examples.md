@@ -105,6 +105,16 @@ There are many ways of solving the problem of the step unit response of the 2nd 
 
 I'll give a few examples below.
 
+**The theory**
+
+$y(t)= \ - z \cdot e^{-\frac{t z}{T}} \cdot \frac{\sin{\left( \frac{t \sqrt{1 - z^2}}{T} \right)}}{\sqrt{1 - z^2}} + 1 - e^{-\frac{t z}{T}} \cdot \cos{\left( \frac{t \sqrt{1 - z} \cdot \sqrt{z + 1}}{T} \right)}$
+
+Simplification with z = 0.5 and T = 1.5 s :
+
+$\displaystyle y(t) = 1.0 - 0.577 \cdot e^{-0.333 t} \cdot \sin{\left( 0.577 t \right)} - 1.0 \cdot e^{-0.333 t} \cdot \cos{\left( 0.577 t \right)}$
+
+This function was obtained by inverse Laplace transformation. A lot of softwares are capable to do that (Python with SymPy, Matlab, Mathematica for example).
+
 ### Second order high pass filter
 The principle used to validate the filter is as follows:
 
