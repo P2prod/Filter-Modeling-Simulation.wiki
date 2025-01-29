@@ -33,9 +33,13 @@ There are 3 ways to model a filter in LTSpice
 
 # Examples
 ## Using components
-![image](https://github.com/user-attachments/assets/fab7100b-696c-4e24-bc89-b04faa5e1331)
+![image](https://github.com/user-attachments/assets/49238471-ab74-4bf8-a903-00b7d849d2ac)
+
 
 ## Using Laplace Transform
-![image](https://github.com/user-attachments/assets/cf94c158-d6ca-460e-b799-189a25785e9e)
+![image](https://github.com/user-attachments/assets/9222cc16-ef88-4d4f-beeb-9130f0c2712d)
+
+
+
 
 
