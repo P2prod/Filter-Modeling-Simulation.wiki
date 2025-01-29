@@ -5,7 +5,7 @@ The filters used in these examples are:
 * the lead-lag filter which is a first order filter with a numerator different from 1,
 * the 2nd order filter (low and high pass)
 
-## Case of Lead-lag filter
+# Case of Lead-lag filter
 Its transfer function is reminded below:
 
 $\displaystyle \frac{Y(p)}{U(p)}=\frac{1+T_1·p}{1+T_2·p}$
@@ -25,12 +25,12 @@ $\displaystyle \tau_1 \cdot {dy(t) \over dt} + 1 =\tau_2 \cdot {du(t) \over dt} 
 * [LTSPICE](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/LTSpice)
 * [OPENMODELICA](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/OPEN-MODELICA)
 
-## Case of 2nd order filter
+# Case of 2nd order filter
 Why a page dedicated to the 2nd-order low pass and high pass filters?
 
 Because these filters are rather difficult and I have decided to present them in a slightly more advanced way, illustrating how to model and simulate  them so that they can be used in simulation tools. To this end, I give examples of code in Python, Matlab, Scilab, etc.
 
-### Second order low pass filter
+## Second order low pass filter
 The transfer function of the second order low pass filter is the following one:
 
 $\displaystyle \frac{Y( p)}{U( p)} = \frac{1}{\tau^{2} \cdotp p^{2} +2 \cdotp z \cdotp \tau \cdotp p+1}$
@@ -57,7 +57,7 @@ So, we get the definitive transfer function for a 2nd-order low pass filter:
 
 $\displaystyle 𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=1$
 
-### Second order high pass filter
+## Second order high pass filter
 The transfer function of the second order high pass filter is the following one:
 
 $\displaystyle \frac{Y( p)}{U( p)} = \frac{\tau ^{2} \cdotp p^{2}}{\tau ^{2} \cdotp p^{2} +2\cdotp z\cdotp \tau \cdotp p+1}$ 
@@ -82,3 +82,6 @@ As we can see, there is a difficulty that does not exist with the second-order l
 To be more precise, the second derivative of a Heaviside function (i.e. a unit step) is the first derivative of a Dirac(t) function:
 
 $\displaystyle \frac{d^2Heaviside(t)}{dt^2} = \frac{dDirac(t)}{dt}$
+
+## Examples
+
