@@ -331,7 +331,7 @@ xlabel('Temps (t)');
 ylabel('Amplitude');
 legend(['Réponse: T=' + string(T_value) + ', z=' + string(z_value)]);
 ```
-Here's an example of code used by Python:
+Here's an example of code used by PYTHON:
 
 ```python
 # Equation différentielle filtre passe-bas d'ordre 2 avec scipy
