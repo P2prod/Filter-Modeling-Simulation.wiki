@@ -26,3 +26,8 @@ $\displaystyle \tau_1 \cdot {dy(t) \over dt} + 1 =\tau_2 \cdot {du(t) \over dt} 
 * [OPENMODELICA](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/OPEN-MODELICA)
 
 ## Case of 2nd order filter
+
+Its transfer function is reminded below:
+
+
+The associated ode is the following one:
