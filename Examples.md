@@ -33,7 +33,7 @@ Because these filters are rather difficult and I have decided to present them in
 ### Second order low pass filter
 The transfer function of the second order low pass filter is the following one:
 
-$\frac{Y( p)}{U( p)} = \frac{1}{\tau^{2} \cdotp p^{2} +2 \cdotp z \cdotp \tau \cdotp p+1}$
+$\displaystyle \frac{Y( p)}{U( p)} = \frac{1}{\tau^{2} \cdotp p^{2} +2 \cdotp z \cdotp \tau \cdotp p+1}$
 
 where p is the Laplace operator. The Laplace variable is also called s. Both are used interchangeably in this article.
 
@@ -45,14 +45,14 @@ Y is the output.
 
 Sometimes, we can found the following expression:
 
-$\frac{Y( p)}{U( p)} = \frac{ \omega^{2}}{p^{2} +2\cdotp z\cdotp \omega \cdotp p+\omega^{2}}$ because : $\tau = \frac{1}{\omega}$  where $\omega$ is natural pulsation.
+$\displaystyle \frac{Y( p)}{U( p)} = \frac{ \omega^{2}}{p^{2} +2\cdotp z\cdotp \omega \cdotp p+\omega^{2}}$ because : $\tau = \frac{1}{\omega}$  where $\omega$ is natural pulsation.
 
 The corresponding ode (ordinary differential equation) is the following one:
 
-$𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=u(t)$
+$\displaystyle 𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=u(t)$
 
 The input can be set to 1 because t is assumed to be > 0. This greatly simplifies calculations, compared with the high-pass filter.
 
 So, we get the definitive transfer function for a 2nd-order low pass filter:
 
-$𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=1$
+$\displaystyle 𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=1$
