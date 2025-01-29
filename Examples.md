@@ -89,9 +89,7 @@ $\displaystyle \frac{d^2Heaviside(t)}{dt^2} = \frac{dDirac(t)}{dt}$
 
 
 ### Second order high pass filter
-The principle used to validate the filter is as follows:
-
-![image](https://github.com/user-attachments/assets/16171906-be47-4233-b899-81376436ffd6)
+[Second order high pass filter](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/2nd-order-high-pass-filter)
 
 
 
