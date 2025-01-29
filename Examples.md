@@ -26,8 +26,33 @@ $\displaystyle \tau_1 \cdot {dy(t) \over dt} + 1 =\tau_2 \cdot {du(t) \over dt} 
 * [OPENMODELICA](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/OPEN-MODELICA)
 
 ## Case of 2nd order filter
+Why a page dedicated to the 2nd-order low pass and high pass filters?
 
-Its transfer function is reminded below:
+Because these filters are rather difficult and I have decided to present them in a slightly more advanced way, illustrating how to model and simulate  them so that they can be used in simulation tools. To this end, I give examples of code in Python, Matlab, Scilab, etc.
 
+### Second order low pass filter
+The transfer function of the second order low pass filter is the following one:
 
-The associated ode is the following one:
+$\frac{Y( p)}{U( p)} = \frac{1}{\tau^{2} \cdotp p^{2} +2 \cdotp z \cdotp \tau \cdotp p+1}$
+
+where p is the Laplace operator. The Laplace variable is also called s. Both are used interchangeably in this article.
+
+$\tau$ is the time constant of the filter and z is its damping coefficient.
+
+U is the input: a unit step also called heaviside.
+
+Y is the output.
+
+Sometimes, we can found the following expression:
+
+$\frac{Y( p)}{U( p)} = \frac{ \omega^{2}}{p^{2} +2\cdotp z\cdotp \omega \cdotp p+\omega^{2}}$ because : $\tau = \frac{1}{\omega}$  where $\omega$ is natural pulsation.
+
+The corresponding ode (ordinary differential equation) is the following one:
+
+$𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=u(t)$
+
+The input can be set to 1 because t is assumed to be > 0. This greatly simplifies calculations, compared with the high-pass filter.
+
+So, we get the definitive transfer function for a 2nd-order low pass filter:
+
+$𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=1$
