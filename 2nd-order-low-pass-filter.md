@@ -20,11 +20,11 @@ I'll give a few examples below.
 
 **The theory**
 
-$y(t)= \ - z \cdot e^{-\frac{t z}{T}} \cdot \frac{\sin{\left( \frac{t \sqrt{1 - z^2}}{T} \right)}}{\sqrt{1 - z^2}} + 1 - e^{-\frac{t z}{T}} \cdot \cos{\left( \frac{t \sqrt{1 - z} \cdot \sqrt{z + 1}}{T} \right)}$
+$\displaystyle y(t)= \ - z \cdot e^{-\frac{t \cdot z}{T}} \cdot \frac{\sin{\left( \frac{t \sqrt{1 - z^2}}{T} \right)}}{\sqrt{1 - z^2}} + 1 - e^{-\frac{t \cdot z}{T}} \cdot \cos{\left( \frac{t \sqrt{1 - z} \cdot \sqrt{z + 1}}{T} \right)}$
 
 Simplification with z = 0.5 and T = 1.5 s :
 
-$\displaystyle y(t) = 1.0 - 0.577 \cdot e^{-0.333 t} \cdot \sin{\left( 0.577 t \right)} - 1.0 \cdot e^{-0.333 t} \cdot \cos{\left( 0.577 t \right)}$
+$\displaystyle y(t) = 1.0 - 0.577 \cdot e^{-0.333 \cdot t} \cdot \sin{\left( 0.577 \cdot t \right)} - 1.0 \cdot e^{-0.333 \cdot t} \cdot \cos{\left( 0.577 \cdot t \right)}$
 
 This function was obtained by inverse Laplace transformation. A lot of softwares are capable to do that (Python with SymPy, Matlab, Mathematica for example). The plot for T = 1.5s and z = 0.5 is given below:
 
@@ -94,7 +94,7 @@ It is possible to obtain the information using a numerical sover such as Runge-K
 
 The differential equation of the 2nd order low-pass filter is given by :
 
-$T^{2} \cdot \frac{d^{2} y(t)}{dt^{2}} +2zT\cdot \frac{dy(t)}{dt} +y(t)=1$
+$\displaystyle T^{2} \cdot \frac{d^{2} y(t)}{dt^{2}} +2zT\cdot \frac{dy(t)}{dt} +y(t)=1$
 
 **_Transformation into a system of first-order equations_**
 
@@ -102,27 +102,27 @@ To solve this equation numerically, we transform it into a system of first-order
 
 By posing:
 
-$v(t)=\frac{dy(t)}{dt}$
+$\displaystyle v(t)=\frac{dy(t)}{dt}$
 
 we obtain the following relationships:
 
-$\frac{dy(t)}{dt} =v(t)$
+$\displaystyle \frac{dy(t)}{dt} =v(t)$
 
-$T^{2} \cdot \frac{dv(t)}{dt} =1-2zT\cdot v(t)-y(t)$
+$\displaystyle T^{2} \cdot \frac{dv(t)}{dt} =1-2zT\cdot v(t)-y(t)$
 
 By insulating:
 
-$\frac{dv(t)}{dt}$
+$\displaystyle \frac{dv(t)}{dt}$
 
 we get:
 
-$\frac{dv(t)}{dt} =\frac{1-2zT\cdot v(t)-y(t)}{T^{2}}$
+$\displaystyle \frac{dv(t)}{dt} =\frac{1-2zT\cdot v(t)-y(t)}{T^{2}}$
 
 **_Vector-based system_**
 
 We can write this system in vector form by introducing the following state vector:
 
-$$
+$$\displaystyle 
 {y} (t)=\begin{bmatrix}
 y(t)\\\
 v(t)
@@ -131,7 +131,7 @@ $$
 
 The system of equations becomes:
 
-$$
+$$\displaystyle 
 \frac{d\mathbf{y} (t)}{dt} =\begin{bmatrix}
 \frac{dy(t)}{dt}\\\
 \frac{dv(t)}{dt}
@@ -145,7 +145,7 @@ $$
 
 The initial conditions of the system are given by :
 
-$y(0)=0,\ \ v(0)=\frac{dy(0)}{dt} =0$
+$\displaystyle y(0)=0,\ \ v(0)=\frac{dy(0)}{dt} =0$
 
 **_Correspondence with Matlab function_**
 
