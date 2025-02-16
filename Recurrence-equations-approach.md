@@ -120,7 +120,7 @@ $\displaystyle s_{n} =\frac{T_{1}}{T_{2}} \cdot e_{n} -\frac{T_{1}}{T_{2}} \cdot
 
 That is: 
 
-$\displaystyle \textcolor[rgb]{1,1,1}{\boxed{s_{n} =a\cdot e_{n} +b\cdot e_{n-1} +c\cdot s_{n-1}}}$ 
+$\displaystyle \boxed{s_{n} =a\cdot e_{n} +b\cdot e_{n-1} +c\cdot s_{n-1}}$ 
 
 with 
 
@@ -155,7 +155,7 @@ $\displaystyle \boxed{s_{n} =\frac{T_{1}}{T_{2} +T_{e}} \cdot e_{n} -\frac{T_{1}
 
 Then, we have :
 
-$\displaystyle \textcolor[rgb]{1,1,1}{\boxed{s_{n} =a\cdot e_{n} +b\cdot e_{n-1} +c\cdot s_{n-1}}}$
+$\displaystyle \boxed{s_{n} =a\cdot e_{n} +b\cdot e_{n-1} +c\cdot s_{n-1}}$
 
 with : 
 
