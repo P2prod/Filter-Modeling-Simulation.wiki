@@ -18,7 +18,7 @@ $\displaystyle \tau_1 \cdot {dy(t) \over dt} + 1 =\tau_2 \cdot {du(t) \over dt} 
 * [SCILAB](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/SCILAB)
 * [XCOS](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/XCOS)
 * [MATLAB](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MATLAB)
-* SIMULINK
+* [SIMULINK](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/SIMULINK)
 * [PYTHON](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/PYTHON)
 * [MATHEMATICA](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MATHEMATICA)
 * [MAPLE](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MAPLE)
