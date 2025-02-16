@@ -307,7 +307,7 @@ data.to_excel(filename, index=False)
 print(f"Les données ont été exportées vers {filename}")
 ```
 
-**A word about the state space modeling apprspace modeling approach (SSM)**
+**A word about the state space modeling approach (SSM)**
 
 This approach is widely used in control system modelisation and simulation in industry.
 
