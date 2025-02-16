@@ -24,7 +24,7 @@ _Remark: z-filters are not covered._
 * [SCILAB](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/SCILAB)
 * [XCOS](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/XCOS)
 * [MATLAB](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MATLAB)
-* SIMULINK
+* [SIMULINK](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/SIMULINK)
 * [PYTHON](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/PYTHON)
 * [MATHEMATICA](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MATHEMATICA)
 * [MAPLE](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MAPLE)
