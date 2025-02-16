@@ -6,7 +6,7 @@ It is possible to move from the time domain to the Laplace domain by means of th
 
 I won't elaborate on this aspect, as it is widely presented in the scientific literature and on the web too.
 
-![Laplace vs Time domain](https://github.com/user-attachments/assets/04109448-b9f9-4c88-84cb-95d88552b4c9)
+![Laplace vs Time domain](https://github.com/user-attachments/assets/f5772c34-82ad-4820-aa2b-ed23c8206ddf)
 
 In the frequency domain (Laplace), the filter equation is easy to solve because we get : $$Y(s) = U(s) \cdot H(s)$$ whereas in the time domain, the equation is complicated to solve because multiplication becomes convolution: $$y(t) = u(t)$$ * $$h(t) $$
 
