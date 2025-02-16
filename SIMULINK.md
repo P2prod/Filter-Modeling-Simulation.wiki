@@ -19,9 +19,7 @@ Let's take the example of the series RLC circuit defined by its transfer functio
 ## Example by rewriting the transfer function with an arrangement of functional blocks 
 We have already seen how to go from a transfer function to a simulable diagram. There are several ways:
 1. [the FT is converted in ODE](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/Differential-equations-(ODE)) and the ODE is depicted with functional blocks such as integrators, summing blocks, gains, etc.)
-2. The ODE is redesigned to be “compatible” with the SSM approach. Cf. picture below regarding the 2nd order low pass filter:
-
-![image](https://github.com/user-attachments/assets/39e0856e-4c45-4114-82c8-e65e5d99d8da)
+2. The ODE is redesigned to be “compatible” with the SSM approach. See Example of a system described with a transfer function in 
 
  
 3. We have also seen how to directly make the link with the [SSM approach](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/State-Space-Modeling-(SSM)) by using the standard SSM block diagram. 
