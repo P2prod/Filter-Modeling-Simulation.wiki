@@ -13,7 +13,7 @@ $\displaystyle \frac{Y(p)}{U(p)}=\frac{1+T_1·p}{1+T_2·p}$
 The associated ode is the following one:
 $\displaystyle \tau_1 \cdot {dy(t) \over dt} + 1 =\tau_2 \cdot {du(t) \over dt} + 1$
 
-* EXCEL
+* [EXCEL](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/EXCEL)
 * [MATHCAD](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MATHCAD)
 * [SCILAB](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/SCILAB)
 * [XCOS](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/XCOS)
