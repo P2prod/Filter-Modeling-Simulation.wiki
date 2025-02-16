@@ -37,13 +37,13 @@ When a unit step is applied to the filter input, the output is a function whose 
 
 **Unit step response characteristic function of a second-order high-pass filter:**
 
-$\displaystyle y(t)=-\frac{ \left(- T \cosh{\left(t \sqrt{-1 + \frac{z^{2}}{T^{2}}} \right)} + z \sinh{\left(t \sqrt{-1 + \frac{z^{2}}{T^{2}}} \right)}\right) e^{- \frac{t z}{T}}}{T \sqrt{-1 + \frac{z^{2}}{T^{2}}}}$
+$\displaystyle y(t)=-\frac{ \left(- T \cosh{\left(t \sqrt{-1 + \frac{z^{2}}{T^{2}}} \right)} + z \sinh{\left(t \sqrt{-1 + \frac{z^{2}}{T^{2}}} \right)}\right) e^{- \frac{t \cdot z}{T}}}{T \sqrt{-1 + \frac{z^{2}}{T^{2}}}}$
 
 
 
 Simplification with z = 0.5 and T = 1.5 s :
 
-$\displaystyle \left(-0.577 \sin(0.577 t) + 1.0 \cos(0.577 t)\right) e^{-0.333 t}$
+$\displaystyle \left(-0.577 \sin(0.577 \cdot t) + 1.0 \cos(0.577 \cdot t)\right) e^{-0.333 \cdot t}$
 
 The curve is the following one:
 
