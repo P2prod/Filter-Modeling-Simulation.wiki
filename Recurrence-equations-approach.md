@@ -3,8 +3,8 @@ This chapter shows how to model an analog filter in a discrete way, so that it c
 
 There are several methods for doing this, and the one I've chosen is the following:
 
-each calculation step is represented as an element of a sequence $$u_n$$, $$y_n$$, etc. The derivative of u(t) is modeled by $$u_n - u_{n-1}$$ divided by Te, which is simply the time between two samples: $$Te = dt = t_n - t_{n-1}$$.
-We therefore have $\frac{du( t)}{dt} = \frac{u_{n} -u_{n-1}}{Te}$ for the derivative of u and we do the same for that of y, and again the same for the second derivatives.
+each calculation step is represented as an element of a sequence $$u_n$$, $$y_n$$, etc. The derivative of u(t) is modeled by $$\displaystyle u_n - u_{n-1}$$ divided by Te, which is simply the time between two samples: $$\displaystyle Te = dt = t_n - t_{n-1}$$.
+We therefore have $\displaystyle \frac{du( t)}{dt} = \frac{u_{n} -u_{n-1}}{Te}$ for the derivative of u and we do the same for that of y, and again the same for the second derivatives.
 
 In EXCEL, this process is remarkably simple, but it is possible to model and simulate this method in non-spreadsheet software such as Scilab, Matlab, Mathcad and so on. In this case, the recurrence equation is used directly.
 
