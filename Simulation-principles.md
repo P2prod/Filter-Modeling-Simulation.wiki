@@ -12,8 +12,8 @@ As the two most commonly used are the **step** and the **pulse**, all modelling/
 I personally use echelon and implusion in this blog.
 
 Among the software used for the examples, there are two families: 
-- freeware such as [SCILAB](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/SCILAB), XCOS, [PYTHON](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/PYTHON), [OPENMODELICA](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/OPEN-MODELICA), OCTAVE, [LTSPICE](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/LTSpice)
-- [MATLAB](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MATLAB), SIMULINK, [MATHCAD](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MATHCAD), [MATHEMATICA](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MATHEMATICA), [MAPLE](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MAPLE), EXCEL.
+- freeware such as [SCILAB](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/SCILAB), [XCOS](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/XCOS), [PYTHON](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/PYTHON), [OPENMODELICA](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/OPEN-MODELICA), OCTAVE, [LTSPICE](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/LTSpice)
+- [MATLAB](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MATLAB), [SIMULINK](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/SIMULINK), [MATHCAD](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MATHCAD), [MATHEMATICA](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MATHEMATICA), [MAPLE](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MAPLE), [EXCEL](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/EXCEL).
 
 There are others that I won't go into here.
 
