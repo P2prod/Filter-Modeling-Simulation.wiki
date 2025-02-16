@@ -16,21 +16,21 @@ The Laplace transform applied to this ODE gives:
    $$a \cdot y'(t) + b \cdot y(t) = u(t)$$
 
 3. Let's apply the Laplace transform with zero initial conditions (y(0) = 0):
-   $$a(sY(s) - y(0)) + bY(s) = U(s)$$
-   $$asY(s) + bY(s) = U(s)$$  (because y(0) = 0)
+   $$a \cdot (s \cdot Y(s) - y(0)) + b \cdot Y(s) = U(s)$$
+   $$a \cdot s \cdot Y(s) + b \cdot Y(s) = U(s)$$  (because y(0) = 0)
 
 4. Let's factor Y(s):
-   $$(as + b)Y(s) = U(s)$$
+   $$(a \cdot s + b) \cdot Y(s) = U(s)$$
 
 5. Let's isolate Y(s):
-   $$Y(s) = \frac{U(s)}{as + b}$$
+   $$Y(s) = \frac{U(s)}{a \cdot s + b}$$
 
 6. The transfer function H(s) is defined as the ratio Y(s)/U(s):
-   $$H(s) = \frac{Y(s)}{U(s)} = \frac{1}{as + b}$$
+   $$H(s) = \frac{Y(s)}{U(s)} = \frac{1}{a \cdot s + b}$$
 
 Therefore, the transfer function is:
 
-$$H(s) = \frac{1}{as + b}$$
+$$H(s) = \frac{1}{a \cdot s + b}$$
 
 ## ODE applied to the filters
 By applying the same principle to the following filters, we can write the corresponding ODEs.
