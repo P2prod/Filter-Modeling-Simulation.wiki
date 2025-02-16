@@ -8,8 +8,8 @@ The example given below illustrates this perfectly.
 
 Mathematically, a state-space model is usually represented by a set of first-order differential or difference equations. The continuous-time representation is given by the following system of equations: 
 
-$$X'(t) = A.X(t) + B.U(t)$$ 
-$$Y(t) = C.X(t) + D.U(t) $$ 
+$$\displaystyle X'(t) = A.X(t) + B.U(t)$$ 
+$$\displaystyle Y(t) = C.X(t) + D.U(t) $$ 
 
 
 where $X(t)$ is the state vector, $U(t)$ is the input vector, $Y(t)$ is the output vector, and $A, B, C, D$ are matrices that define the dynamics of the system.
@@ -35,92 +35,92 @@ _Note: If we wanted to focus on the state of the inductor, the output of the sys
 * The input of the system is the source voltage $U$, 
 * The state variables of this circuit are : $i(t)$ and $v_c(t)$, beacuse these variables characterise the state of the system at each instant , considering we focuse on the capacitor (it is our choice). So, we can write:
 
-$$X = \begin{bmatrix} i(t) \\\ v_c(t) \end{bmatrix}$$
+$$\displaystyle X = \begin{bmatrix} i(t) \\\ v_c(t) \end{bmatrix}$$
 
 Therefore, we get: 
 
-$$X' = \begin{bmatrix} {di(t) \over dt}  \\\ {dv_v(t) \over dt} \end{bmatrix} $$
+$$\displaystyle X' = \begin{bmatrix} {di(t) \over dt}  \\\ {dv_v(t) \over dt} \end{bmatrix} $$
 
 * The parameters are $R$, $L$ and $C$,
 * The output is the voltage across the capacitor $v_c(t)$.
 
 **The differential equations governing this circuit are:**
 
-$(1) : U = R.i(t) + L{di(t) \over dt} + v_c(t)$
+$\displaystyle (1) : U = R.i(t) + L{di(t) \over dt} + v_c(t)$
 
-$(2) : v_c(t) = \int {\frac{i(t)}{C} }.dt$
+$\displaystyle (2) : v_c(t) = \int {\frac{i(t)}{C} }.dt$
 
 
 
-From (1) we can write : ${di(t) \over dt} = -\frac{R}{L}.i(t) - \frac{v_c(t)}{L} + \frac{U}{L}$
+From (1) we can write : $\displaystyle {di(t) \over dt} = -\frac{R}{L}.i(t) - \frac{v_c(t)}{L} + \frac{U}{L}$
 
-From (2) we can write : ${dv_c(t) \over dt} = \frac{i(t)}{C}$
+From (2) we can write : $\displaystyle {dv_c(t) \over dt} = \frac{i(t)}{C}$
 
 Then we get : 
 
-$$X' = \begin{bmatrix} -\frac{R}{L}.i(t) - \frac{v_c(t)}{L} + \frac{U}{L}  \\\ {i(t) \over C} \end{bmatrix}$$
+$$\displaystyle X' = \begin{bmatrix} -\frac{R}{L}.i(t) - \frac{v_c(t)}{L} + \frac{U}{L}  \\\ {i(t) \over C} \end{bmatrix}$$
 
 By rearranging the equations of the matrix $X'$ as a function of $X$ and $U$, we obtain : 
  
-$$\boxed { X' = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 0\end{bmatrix}\begin{bmatrix} i(t) \\\ {v_c(t)} \end{bmatrix} + \begin{bmatrix} -\frac{1}{L} \\\ {0} \end{bmatrix}[U]}$$
+$$\displaystyle \boxed { X' = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 0\end{bmatrix}\begin{bmatrix} i(t) \\\ {v_c(t)} \end{bmatrix} + \begin{bmatrix} -\frac{1}{L} \\\ {0} \end{bmatrix}[U]}$$
 
 where  
 
-$$A = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 0\end{bmatrix}$$  
-$$X = \begin{bmatrix} i(t) \\\ {v_c(t)} \end{bmatrix}$$ 
-$$B = \begin{bmatrix} -\frac{1}{L} \\\ {0} \end{bmatrix}$$ 
-$$u = [U]$$
+$$\displaystyle A = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 0\end{bmatrix}$$  
+$$\displaystyle X = \begin{bmatrix} i(t) \\\ {v_c(t)} \end{bmatrix}$$ 
+$$\displaystyle B = \begin{bmatrix} -\frac{1}{L} \\\ {0} \end{bmatrix}$$ 
+$$\displaystyle u = [U]$$
 
 **Now let's consider ${\displaystyle Y}$:**
 
-we know that $Y(t) = C.X(t) + D.U(t)$. _(Note that the matrix C is different from the capacitor C)._
+we know that $\displaystyle Y(t) = C.X(t) + D.U(t)$. _(Note that the matrix C is different from the capacitor C)._
 
-As we have $y(t) = v_c(t)$ , we can write that : 
+As we have $\displaystyle y(t) = v_c(t)$ , we can write that : 
 
-$$\boxed {Y = \begin{bmatrix} 0 & 1\\ \end{bmatrix} \begin{bmatrix} i(t) \\\ v_c(t) \end{bmatrix}}$$ 
+$$\displaystyle \boxed {Y = \begin{bmatrix} 0 & 1\\ \end{bmatrix} \begin{bmatrix} i(t) \\\ v_c(t) \end{bmatrix}}$$ 
 
 regarding the state variables.
 
 As a result, we have 
 
-$$C = \begin{bmatrix} 0 & 1\\ \end{bmatrix}$$ 
+$$\displaystyle C = \begin{bmatrix} 0 & 1\\ \end{bmatrix}$$ 
 
-and $$D = [0]$$
+and $$\displaystyle D = [0]$$
 
 **Summary**
 
 ***
 
-$$\boxed
+$$\displaystyle \boxed
 {
 A = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 0\end{bmatrix}
 }
 $$
 
-$$\boxed
+$$\displaystyle \boxed
 {
 B = \begin{bmatrix} -\frac{1}{L} \\\ {0} \end{bmatrix}
 }
 $$
 
-$$\boxed
+$$\displaystyle \boxed
 {
 C = \begin{bmatrix} 0 & 1 \\ \end{bmatrix}
 }
 $$
 
-$$\boxed {D = [0]}$$
+$$\displaystyle \boxed {D = [0]}$$
 
 ***
 **Remark: for a second order system, the dimension of the matricies are always:**
 
-$$A -> \begin{bmatrix} a_1 & a_2 \\\ a_3 & a_4 \end{bmatrix}$$
+$$\displaystyle A -> \begin{bmatrix} a_1 & a_2 \\\ a_3 & a_4 \end{bmatrix}$$
 
-$$B -> \begin{bmatrix} b_1  \\\ b_2  \end{bmatrix}$$
+$$\displaystyle B -> \begin{bmatrix} b_1  \\\ b_2  \end{bmatrix}$$
 
-$$C -> \begin{bmatrix} c_1 & c_2 \\  \end{bmatrix}$$
+$$\displaystyle C -> \begin{bmatrix} c_1 & c_2 \\  \end{bmatrix}$$
 
-$$D -> \begin{bmatrix} d_1  \\  \end{bmatrix}$$
+$$\displaystyle D -> \begin{bmatrix} d_1  \\  \end{bmatrix}$$
 
 # Example of a system described with a transfer function
 Let's take the same serial RLC circuit as above. It can be depicted by the following diagram, where ${\displaystyle U(p)}$ is the input of the system and 
@@ -144,29 +144,29 @@ $\displaystyle {Y(p) \over U(p)}=\frac{1}{L.C.p^2.+R.C.p+1}=\frac{1}{(\tau.p)^2.
 
 Let's develop the transfer function:
 
-$(L.C.p^2.+R.C.p+1).Y(p)=U(p)$
+$\displaystyle (L.C.p^2.+R.C.p+1).Y(p)=U(p)$
 
-$L.C.Y(p).p^2+R.C.Y(p).p+Y(p)=U(p)$
+$\displaystyle L.C.Y(p).p^2+R.C.Y(p).p+Y(p)=U(p)$
 
 Inverse Laplace transform gives :
 
-$(1) :  L \cdot C \cdot y"(t) + R \cdot C \cdot y'(t) + y(t) = u(t)$
+$\displaystyle (1) :  L \cdot C \cdot y"(t) + R \cdot C \cdot y'(t) + y(t) = u(t)$
 
 Now we have a second order differential equation. Let's transfom it into a first order differential equation system :
 
 Let's do the following replacements :
 
-* $y(t)=x_1$
-* $y'(t)=x_2$
-* $u(t)=u$
+* $\displaystyle y(t)=x_1$
+* $\displaystyle y'(t)=x_2$
+* $\displaystyle u(t)=u$
 
 By the way, we have got 
 
-$$X=\begin{bmatrix} x_1 \\\ x_2 \end{bmatrix}$$
+$$\displaystyle X=\begin{bmatrix} x_1 \\\ x_2 \end{bmatrix}$$
 
 then 
 
-$$X'=\begin{bmatrix} x'_1 \\\ x'_2 \end{bmatrix} = \begin{bmatrix} ? \\\ ? \end{bmatrix}$$
+$$\displaystyle X'=\begin{bmatrix} x'_1 \\\ x'_2 \end{bmatrix} = \begin{bmatrix} ? \\\ ? \end{bmatrix}$$
 
 According to the previous changes in variables, we have : $x'_1=x_2$
 
@@ -176,18 +176,18 @@ That's it, we have $\displaystyle x'_1$ and $\displaystyle x'_2$.
 
 Then : 
 
-$$X'= \begin{bmatrix} x'_1 \\\ x'_2 \end{bmatrix}=\begin{bmatrix} x_2 \\\ -{1 \over L.C}x_1-{R \over L}x_2+{u \over L.C} \end{bmatrix}=\begin{bmatrix} 0 & 1 \\\ -{1 \over L.C} & -{R \over L} \end{bmatrix} \cdot \begin{bmatrix} x_1  \\\ x_2 \end{bmatrix} + \begin{bmatrix} 0 \\\ {1 \over L.C} \end{bmatrix} \cdot U$$
+$$\displaystyle X'= \begin{bmatrix} x'_1 \\\ x'_2 \end{bmatrix}=\begin{bmatrix} x_2 \\\ -{1 \over L.C}x_1-{R \over L}x_2+{u \over L.C} \end{bmatrix}=\begin{bmatrix} 0 & 1 \\\ -{1 \over L.C} & -{R \over L} \end{bmatrix} \cdot \begin{bmatrix} x_1  \\\ x_2 \end{bmatrix} + \begin{bmatrix} 0 \\\ {1 \over L.C} \end{bmatrix} \cdot U$$
 
-As we have $y(t)=x_1$, then :
+As we have $\displaystyle y(t)=x_1$, then :
 
-$$Y=\begin{bmatrix} 1 & 0 \\  \end{bmatrix}\begin{bmatrix} x_1 \\\ x_2 \end{bmatrix}$$
+$$\displaystyle Y=\begin{bmatrix} 1 & 0 \\  \end{bmatrix}\begin{bmatrix} x_1 \\\ x_2 \end{bmatrix}$$
 
 So we can express now the canonical matrices of the system : 
 
-$$A=\begin{bmatrix} 0 & 1 \\\ -{1 \over L.C} & -{R \over L} \end{bmatrix}$$ 
-$$B=\begin{bmatrix} 0 \\\ {1 \over L.C} \end{bmatrix}$$ 
-$$C=\begin{bmatrix} 1 & 0 \\  \end{bmatrix}$$ 
-$$D=[0]$$
+$$\displaystyle A=\begin{bmatrix} 0 & 1 \\\ -{1 \over L.C} & -{R \over L} \end{bmatrix}$$ 
+$$\displaystyle B=\begin{bmatrix} 0 \\\ {1 \over L.C} \end{bmatrix}$$ 
+$$\displaystyle C=\begin{bmatrix} 1 & 0 \\  \end{bmatrix}$$ 
+$$\displaystyle D=[0]$$
 
 # Table of SSM equations 
 Below is a catalogue of the most common filters with their transfer function and the equations derived from the State Space Modelling approach in order to code them withn Modelica or other softwares:
