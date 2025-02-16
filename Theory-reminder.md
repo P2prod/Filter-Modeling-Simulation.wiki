@@ -1,6 +1,6 @@
 # Here's a bit of theory
 
-Analog filters are characterized by their transfer function, which defines the ratio of the filter output signal to the filter input signal $$H(s) = \frac{Y(s)}{U(s)}$$
+Analog filters are characterized by their transfer function, which defines the ratio of the filter output signal to the filter input signal $$\displaystyle H(s) = \frac{Y(s)}{U(s)}$$
 , in the Laplace domain (frequency domain) where time is replaced by a variable named p or s. In this blog, I will use indifferently p and s.
 It is possible to move from the time domain to the Laplace domain by means of the transform of the same name, and vice versa (from the Laplace domain to the time domain) by means of the inverse...Laplace transform. 
 
