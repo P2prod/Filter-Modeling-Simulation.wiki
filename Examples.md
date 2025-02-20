@@ -66,12 +66,13 @@ where p is the Laplace operator. The Laplace variable is also called s. Both are
 
 $\tau$ is the time constant of the filter and z is its damping coefficient.
 
-U is the input: a unit step also called heaviside.
+U is the input: a unit step also called heaviside in this example.
 
 Y is the output.
 
+Sometimes, we can found the following expression:
 $\displaystyle \frac{p^2}{p^2+2\cdot z\cdot ω\cdot s+ω^2}$
-because : $\tau = \frac{1}{\omega}$  where <math>\omega</math> is natural pulsation.
+because : $\tau = \frac{1}{\omega}$  where $\omega$ is natural pulsation.
 
 The corresponding ode (ordinary differential equation) is the following one:
 
