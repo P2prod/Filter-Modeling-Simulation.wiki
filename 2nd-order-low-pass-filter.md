@@ -32,7 +32,7 @@ This function was obtained by inverse Laplace transformation. A lot of softwares
 
 The initial value is 0 and the initial slope is 0. These values are used in the following calculations. They are intrinsically linked to the filter itself when the input is a unit step.
 
-See more with this Jupyter Notebook : [Second order high pass filter theory.ipynb](https://github.com/P2prod/Filter-Modeling-Simulation/blob/main/Second%20order%20low%20pass%20filter%20theory.ipynb)
+See more with this Jupyter Notebook : [Second order low pass filter theory.ipynb](https://github.com/P2prod/Filter-Modeling-Simulation/blob/main/Second%20order%20low%20pass%20filter%20theory.ipynb)
 
 
 The code to get the theoterical function and this plot is given below in Python with Sympy:
