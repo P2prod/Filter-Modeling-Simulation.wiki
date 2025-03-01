@@ -12,7 +12,10 @@ $$\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \
 ```math
 \left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)
 ```
-$`\boxed{y = a.x +b}`$
+
+$$
+\fbox{$s_{n}=\frac{T_{1}}{T_{2}+T_{e}}\cdot e_{n}-\frac{T_{1}}{T_{2}+T_{e}}\cdot e_{n-1}+\frac{T_{2}}{T_{2}+T_{e}}\cdot s_{n-1}$}
+$$
 
 
 https://quicklatex.com/cache3/53/ql_e0d7135036cacf37cf030583ad0e4053_l3.png
