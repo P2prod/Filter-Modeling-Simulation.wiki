@@ -340,7 +340,7 @@ OpenModelica is a powerfull opensource multi-physics simullator, where it is pos
 # Influence of z on the step response
 Low values of z (z<1) generates oscillations. 
 
-![image](C:\Users\Pascal\Documents\Knowledge Transfer\2nd order low pass Filter Step - multipe z response plot.png)
+![2nd order low pass Filter Step - multipe z response plot](https://github.com/user-attachments/assets/a6dd012f-a62a-47b4-8363-cab8c4ebe59f)
 
 The Python code to plot the curves:
 
