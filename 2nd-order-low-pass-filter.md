@@ -336,3 +336,47 @@ end SecondOrderLoPassFilter;
 Admire the compactness of this code!
 
 OpenModelica is a powerfull opensource multi-physics simullator, where it is possible to developp its own codes and functional blocks
+
+# Influence of z on the step response
+Low values of z (z<1) generates oscillations. 
+
+![](C:\Users\Pascal\Documents\Knowledge Transfer\2nd order low pass Filter Step - multipe z response plot.png)
+
+The Python code to plot the curves:
+
+```
+#-------------------------------------------------------------------------------
+# Name:       2nd order low pass Filter Step - multipe z response plot
+# Created:     12/03/2025
+#-------------------------------------------------------------------------------
+
+import control as ct
+import numpy as np
+import matplotlib.pyplot as plt
+
+T = 1.5
+z_values = [0.2, 0.5, 0.7, 1.5, 3]  # Liste des valeurs de z
+
+# Créer une variable 's' pour les opérations algébriques sur les systèmes SISO
+s = ct.tf('s')
+
+# Définir l'intervalle de temps
+T_sim = np.linspace(0, 100, 1000)  # de 0 à 10 s avec 1000 points
+
+plt.figure(figsize=(10, 6))
+
+for z in z_values:
+    H = 1 / (T**2 * s**2 + 2 * z * T * s + 1)  # Fonction de transfert
+    t, y = ct.step_response(H, T=T_sim)  # Calcul de la réponse indicielle
+    plt.plot(t, y, label=f'z={z}')  # Tracé de la courbe
+
+# Personnalisation du graphique
+plt.grid(True)
+plt.legend()
+plt.title('Réponse indicielle pour différentes valeurs de z')
+plt.xlabel('Temps (s)')
+plt.ylabel('Amplitude')
+
+# Affichage du graphique
+plt.show()
+```
