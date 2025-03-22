@@ -88,7 +88,7 @@ l'étage d'entrée est constitué d'une paire de transistors bipolaires T1, T2, 
 
 Le transistor T3 associé au condensateur C va permettre de filtrer et donc de stabiliser l'amplificateur. Cette opération est essentielle dans la conception d’un amplificateur. C agit de la façon suivante : aux basses fréquences, le condensateur est vu comme un circuit ouvert, et le signal $\Delta i$ passe tout entier dans la base de T3 pour y être amplifié (j’appelle $\Delta i$, i dans la suite). Au contraire, aux fréquences élevées, le condensateur est vu comme un court-circuit et le transistor est shunté : les fréquences élevées ne sont pas amplifiées, la stabilité est assurée. Mis en équation cela donne aux bornes du condensateur C :
 
-$ v = \frac{1}{C} \cdot \int i \cdot dt $. (intégrateur)
+$v = \frac{1}{C} \cdot \int i \cdot dt$ (le condensateur est un intégrateur).
 
 Or le slew rate est par définition la variation dans le temps de la tension de sortie lorsque la puissance fournie à la charge est maximum : $SR = ( \frac{dV}{dt})_{MAX}$.
 
@@ -99,3 +99,25 @@ Au maximum, la paire différentielle fournit Ip au condensateur C, donc on a en 
 $SR = \frac{Ip}{C}$ . En général, Ip est de l'ordre du milliampère et C de l'ordre de 30pF, on a donc un slew rate de l'ordre de 33 V/µs.
 
 On comprend alors que tout signal d'entrée ayant une dynamique supérieure au slew rate de l'ampli sera déformé et produira une saturation désagréable pour l'oreille. On vient donc de voir comment la DIT est liée au slew rate.
+
+## Compensation en fréquence de l'ampli
+La stabilité d'un ampli est liée à la phase qu'il présente aux gains voisins de l'unité.
+
+En effet, un système asservi quel qu'il soit (ampli, régulation, filtre, etc…) devient instable et peut se mettre à osciller si la phase approche de 180°. A 180° tout juste, la compensation s'ajoute au signal d'entrée et le tout oscille. Ce qui signifie dans le cas qui nous intéresse, qu’une rotation de phase de 180° ne doive pas apparaître avant le gain unitaire (Au delà on s’en moque puisque le système n’amplifie plus). Les courbes de Bode ci-dessous vont permettre de concrétiser les choses :
+
+![bode non compense](https://github.com/user-attachments/assets/8ec4e466-e3d8-4605-8ad2-8d6508e38131)
+
+Afin d'éviter tout risque, on va "compenser l'amplificateur en fréquence", c'est-à-dire que l'on va modifier ses courbes de bode de façon à obtenir un gain unitaire dans la partie « premier ordre » du filtre donc avec une phase très loin des 180° fatidiques. La différence entre la phase à 0dB et 180° s'appelle la marge de phase. Pour avoir un ampli stable il faut donc avoir une marge de phase suffisante, et en pratique on ne descend pas en dessous de 45°. Les constructeurs en fait vont beaucoup plus loin et doublent la mise. Le schéma ci-dessous illustre graphiquement l'opération :
+
+![bode compense](https://github.com/user-attachments/assets/510ef276-944f-4906-8966-8c7d7ee3d047)
+
+Une méthode ultra-simple pour réaliser cette compensation est justement de disposer le condensateur C entre base et collecteur de T3. La conséquence est que la bande passante de l’amplificateur en boucle ouverte diminue (f’1 se décale vers la gauche) et donc que plus le gain en boucle ouverte est élevé et plus la valeur de C devra être grande pour assurer la stabilité (la translation représentée sur la figure précédente devra être plus forte).  Il y a donc un dilemme entre d'une part la stabilité et d'autre part la rapidité d'un ampli, ce qui revient à faire un compromis entre la DHT et la DIT.
+
+Pour résumer :
+
+* DHT faible = A élevé donc C élevé pour une bonne stabilité donc SR faible d’où apparition de DIT
+* DIT faible = SR élevé donc C faible donc A faible d’où apparition de DHT
+
+## Le bon compromis
+
+Lors de la conception d'un ampli, l'art consiste à trouver le bon équilibre entre DHT et DIT,  par des solutions technologiques adaptées .Ces aspects de réalisations pratiques seront développés dans un deuxième volet qui présentera des schémas concrets, des solutions éprouvées, et une comparaison des technologies mises en œuvre.
