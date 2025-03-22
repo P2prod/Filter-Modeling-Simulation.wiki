@@ -35,14 +35,67 @@ Le triangle représente l'amplificateur et le carré la contre-réaction.
 
 On voit que : $Vs = A \cdot (Ve – \beta \cdot Vs)$ d'où $\displaystyle \frac{Vs}{Ve} = \frac{A}{(1+A \cdot \beta)}$
 
-Le nouveau gain est donc $\frac{A}{(1+A \cdot \beta)}$. Le gain d'origine de l'ampli (celui sans contre-réaction – on dit aussi en boucle ouverte) est donc divisé par le terme $1+A \cdot \beta$. En général A. b est assez élevé en tout cas par rapport à 1 et on peut donc approximer la formule précédente par $\frac{Vs}{Ve} = \frac{1}{\beta}$. $1 \over \beta$ est une valeur constante et donc linéaire. On démontre, mais je ne le ferai pas ici et je renvoie à l’excellent livre de Michel Girard « Amplificateurs de puissance » §5.2.2.2 page 267, que le taux de distorsion harmonique est divisé par $1+A \cdot \beta$ pour un ampli contre-réactionné. En général A=100000 et $\beta = 0.1$, donc $1+ A \cdot \beta = 10001$. Ce qui signifie que la distorsion harmonique totale est divisée par 10000, d’où les chiffres « fabuleux » de l’époque (DHT < 0.0001%).
+Le nouveau gain est donc $\frac{A}{(1+A \cdot \beta)}$. Le gain d'origine de l'ampli (celui sans contre-réaction – on dit aussi en boucle ouverte) est donc divisé par le terme $1+A \cdot \beta$. En général A. b est assez élevé en tout cas par rapport à 1 et on peut donc approximer la formule précédente par $\frac{Vs}{Ve} = \frac{1}{\beta}$ où $1 \over \beta$ est une valeur constante et donc linéaire. On démontre, mais je ne le ferai pas ici et je renvoie à l’excellent livre de Michel Girard « Amplificateurs de puissance » §5.2.2.2 page 267, que le taux de distorsion harmonique est divisé par $1+A \cdot \beta$ pour un ampli contre-réactionné. En général A=100000 et $\beta = 0.1$, donc $1+ A \cdot \beta = 10001$. Ce qui signifie que la distorsion harmonique totale est divisée par 10000, d’où les chiffres « fabuleux » de l’époque (DHT < 0.0001%).
 
 Seulement voilà, ces « super-amplis » ne sonnaient pas terribles et en tout cas moins bien que certaines réalisations plus artisanales présentant des DHT de l’ordre du %.
 
+### Quelle en était la cause ?
+
+La raison est assez simple en fin de compte. Mais il aura fallu beaucoup de persévérance et d'écoute à un certain Matti Otala pour percer ce mystère. C'est lui qui le premier mit en avant l'idée que la musique ne peut pas être modélisée par de simple sinusoïdes, mais que comportant des transitoires (les fortissimo en musique classique par exemple), il était nécessaire de les modéliser aussi. C'est ainsi que l'on arriva à la conclusion que trop de contre-réaction était nuisible pour la bonne sonorité d'un ampli. Voici pourquoi.
+
+## Qu'est-ce que la DIT?
+En examinant à nouveau le schéma de l'ampli contre-réactionné ci-dessous, on remarque qu'un signal d'entrée qui n'est plus une sinusoïde bien sage mais un transitoire rapide va saturer l'étage d'entrée de l'ampli.
 
 
+![ampli en Boucle fermee](https://github.com/user-attachments/assets/a8955faa-0841-4472-8437-30b74eeb9e8c)
+
+En effet, la contre-réaction a une certaine inertie pour assurer sa fonction, et le temps qu'elle entre en jeu tout se passe comme si l'ampli était en boucle ouverte comme l'illustre le schéma ci-après,
 
 
+![ampli boucle ouverte](https://github.com/user-attachments/assets/5203d173-f624-4565-811a-79d592e986c6)
+
+Le transitoire a alors déjà traversé le premier étage (en boucle ouverte, puisque justement la CR n'est pas encore opérationnelle!) Avec un gain de l'ordre de 105 la saturation est franche et totale, et génère une nouvelle sorte de distorsion : la DIT (Distorsion d'Intermodulation Transitoire). Bien sûr, le transitoire est bref, et l'impression désagréable qui est perçue est passagère.
+
+Voici représenté le phénomène de saturation de l'ampli sur un transitoire rapide :
 
 
- 
+![saturation transitoire](https://github.com/user-attachments/assets/7394d389-338b-48eb-85b5-649a93c4c6d7)
+
+On voit que le signal d'entré Ve , qui est un échelon, sature l'ampli avant que la CR n'ait eu le temps d'intervenir. La saturation est assez brève, cependant, ce qui a permis aux constructeurs de l'époque de commercialiser ce genre d'ampli, l'impression désagréable étant assez brève elle aussi.
+
+Ceci dit, l'oreille est beaucoup plus sensible à la DIT qu'à la DHT, et une nouvelle race d'amplificateur devait voir le jour.
+
+### La DIT est liée intrinsèquement à la conception de l'ampli 
+En examinant la modélisation d'un ampli de puissance ci dessous, 
+
+![modelisation ampli](https://github.com/user-attachments/assets/0a5344b1-88e5-461a-83df-112131543c9d)
+
+on remarque la présence d'un filtrage RC entre l'étage d'entrée et le module de puissance. Ce filtre modélise la limitation de la bande passante d'un amplificateur nécessaire à sa stabilité. Sans cette limitation, l'amplificateur deviendrait un superbe oscillateur. Et c'est justement ce filtre qui va limiter la dynamique d'entrée et qui va conditionner le niveau admissible avant saturation, donc le taux de DIT. Voyons comment.
+
+## DIT et Slew rate  
+En fait, un transitoire de type échelon par exemple (a), est en pratique un signal de type rampe (b) caractérisé par une variation d'amplitude DV et un temps de montée Dt (dynamique DV/Dt) :
+
+
+![echelon](https://github.com/user-attachments/assets/92f028a5-2213-481b-9d11-c83ff09daa0b)
+
+L'amplificateur lui-même est caractérisé par sa capacité à réagir plus ou moins rapidement à un transitoire comme on l'a vu plus haut. Cette caractéristique est appelée Slew Rate (ou vitesse) de l'amplificateur et est directement conditionnée par le filtrage passe-bas RC décrit un peu plus haut. Le slew rate (SR) est exprimé en V/µs.
+Pour bien comprendre pourquoi, examinons la structure classique d'un amplificateur réel du commerce :
+
+
+![structure ampli](https://github.com/user-attachments/assets/e673787e-f915-47e3-a16b-f8f97a1c5161)
+
+l'étage d'entrée est constitué d'une paire de transistors bipolaires T1, T2, qui transforme le DV qui n’est autre que (Ve - bVs), en Di. Ce Di est ensuite envoyé à l’étage suivant via T3. La paire T1, T2 est polarisée par un courant Ip, généré par le générateur de courant G. Au passage on remarque la présence des résistances de contre-réaction R1 et R2 qui définissent le b (b = 1+ R1/R2 ).
+
+Le transistor T3 associé au condensateur C va permettre de filtrer et donc de stabiliser l'amplificateur. Cette opération est essentielle dans la conception d’un amplificateur. C agit de la façon suivante : aux basses fréquences, le condensateur est vu comme un circuit ouvert, et le signal Di passe tout entier dans la base de T3 pour y être amplifié (j’appelle Di, i dans la suite). Au contraire, aux fréquences élevées, le condensateur est vu comme un court-circuit et le transistor est shunté : les fréquences élevées ne sont pas amplifiées, la stabilité est assurée. Mis en équation cela donne aux bornes du condensateur C :
+
+ v = 1/C¦idt. (intégrateur)
+
+ Or le slew rate est par définition la variation dans le temps de la tension de sortie lorsque la puissance fournie à la charge est maximum : SR = ( dV/dt)MAX.
+
+Vs est la tension qui va attaquer l'étage de puissance qui travaille lui en courant, il s'agit donc de la tension de sortie de T3.
+
+Au maximum, la paire différentielle fournit Ip au condensateur C, donc on a en dérivant l'équation de l'intégrateur:
+
+SR = Ip/C . En général, Ip est de l'ordre du milliampère et C de l'ordre de 30pF, on a donc un slew rate de l'ordre de 33.3 v/µs.
+
+On comprend alors que tout signal d'entrée ayant une dynamique supérieure au slew rate de l'ampli sera déformé et produira une saturation désagréable pour l'oreille. On vient donc de voir comment la DIT est liée au slew rate.
