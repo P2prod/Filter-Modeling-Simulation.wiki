@@ -25,3 +25,6 @@ https://quicklatex.com/cache3/53/ql_e0d7135036cacf37cf030583ad0e4053_l3.png
 ![image](https://github.com/user-attachments/assets/5a330fe8-3e29-4052-89a8-6c0fd1ad76b0)
 
 ![Essai avec quicklatex come](https://github.com/user-attachments/assets/488db498-0c75-4ce0-93c5-9d9d6d69f837)
+
+
+$v = \frac{1}{C} \cdot \int i \cdot dt$
