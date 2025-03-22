@@ -84,18 +84,18 @@ Pour bien comprendre pourquoi, examinons la structure classique d'un amplificate
 
 ![structure ampli](https://github.com/user-attachments/assets/e673787e-f915-47e3-a16b-f8f97a1c5161)
 
-l'étage d'entrée est constitué d'une paire de transistors bipolaires T1, T2, qui transforme le DV qui n’est autre que (Ve - bVs), en Di. Ce Di est ensuite envoyé à l’étage suivant via T3. La paire T1, T2 est polarisée par un courant Ip, généré par le générateur de courant G. Au passage on remarque la présence des résistances de contre-réaction R1 et R2 qui définissent le b (b = 1+ R1/R2 ).
+l'étage d'entrée est constitué d'une paire de transistors bipolaires T1, T2, qui transforme le $\Delta V$ qui n’est autre que $(Ve - \beta \cdot Vs)$, en $\Delta i$. Ce $\Delta i$ est ensuite envoyé à l’étage suivant via T3. La paire T1, T2 est polarisée par un courant Ip, généré par le générateur de courant G. Au passage on remarque la présence des résistances de contre-réaction R1 et R2 qui définissent le $\beta$ ($\beta = 1+ \frac{R1}{R2} ).
 
-Le transistor T3 associé au condensateur C va permettre de filtrer et donc de stabiliser l'amplificateur. Cette opération est essentielle dans la conception d’un amplificateur. C agit de la façon suivante : aux basses fréquences, le condensateur est vu comme un circuit ouvert, et le signal Di passe tout entier dans la base de T3 pour y être amplifié (j’appelle Di, i dans la suite). Au contraire, aux fréquences élevées, le condensateur est vu comme un court-circuit et le transistor est shunté : les fréquences élevées ne sont pas amplifiées, la stabilité est assurée. Mis en équation cela donne aux bornes du condensateur C :
+Le transistor T3 associé au condensateur C va permettre de filtrer et donc de stabiliser l'amplificateur. Cette opération est essentielle dans la conception d’un amplificateur. C agit de la façon suivante : aux basses fréquences, le condensateur est vu comme un circuit ouvert, et le signal $\Delta i$ passe tout entier dans la base de T3 pour y être amplifié (j’appelle $\Delta i$, i dans la suite). Au contraire, aux fréquences élevées, le condensateur est vu comme un court-circuit et le transistor est shunté : les fréquences élevées ne sont pas amplifiées, la stabilité est assurée. Mis en équation cela donne aux bornes du condensateur C :
 
- v = 1/C¦idt. (intégrateur)
+$ \displaystyle v = \frac{1}{C} \cdot \int i \cdot dt$. (intégrateur)
 
- Or le slew rate est par définition la variation dans le temps de la tension de sortie lorsque la puissance fournie à la charge est maximum : SR = ( dV/dt)MAX.
+Or le slew rate est par définition la variation dans le temps de la tension de sortie lorsque la puissance fournie à la charge est maximum : $SR = ( \frac{dV}{dt})_MAX$.
 
 Vs est la tension qui va attaquer l'étage de puissance qui travaille lui en courant, il s'agit donc de la tension de sortie de T3.
 
 Au maximum, la paire différentielle fournit Ip au condensateur C, donc on a en dérivant l'équation de l'intégrateur:
 
-SR = Ip/C . En général, Ip est de l'ordre du milliampère et C de l'ordre de 30pF, on a donc un slew rate de l'ordre de 33.3 v/µs.
+$SR = \frac{Ip}{C}$ . En général, Ip est de l'ordre du milliampère et C de l'ordre de 30pF, on a donc un slew rate de l'ordre de 33 V/µs.
 
 On comprend alors que tout signal d'entrée ayant une dynamique supérieure au slew rate de l'ampli sera déformé et produira une saturation désagréable pour l'oreille. On vient donc de voir comment la DIT est liée au slew rate.
