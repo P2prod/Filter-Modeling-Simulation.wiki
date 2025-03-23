@@ -74,6 +74,15 @@ En examinant la modélisation d'un ampli de puissance ci dessous,
 
 on remarque la présence d'un filtrage RC entre l'étage d'entrée et le module de puissance. Ce filtre modélise la limitation de la bande passante d'un amplificateur nécessaire à sa stabilité. Sans cette limitation, l'amplificateur deviendrait un superbe oscillateur. Et c'est justement ce filtre qui va limiter la dynamique d'entrée et qui va conditionner le niveau admissible avant saturation, donc le taux de DIT. Voyons comment.
 
+_Remarque_ : l'étage d'entrée se comporte comme un filtre passe bas d'ordre 1 et de gain A. Sa fonction de transfert est donc de la forme 
+$\frac{A}{1+\tau_1 \cdot s}$  avec $\tau_1 = \frac{1}{2 \cdot \pi \cdot f_1}$ où $f_1$ = fréquence de coupure de l'étage d'entrée.
+
+Par ailleurs, le filtre RC (ordre 1) a également le même type de fonction de transfert avec une constante de temps $\tau_2= \frac{1}{2 \cdot \pi \cdot f_2}$ et un gain de 1. $f_2$ = fréquence de coupure du filtre RC.
+
+Mis en série, ces deux filtres constituent un filtre passe bas d'ordre 2 de gain A avec 2 fréquences de coupure $f_1$ et $f_2$ : 
+
+$\frac{A}{1+\tau_1 \cdot s} \cdot \frac{1}{1+\tau_2 \cdot s}$ = $\frac{A}{1+(\tau_1+\tau_2) \cdot s + \tau_1 \cdot \tau_2 \cdot s^2}$
+
 ## DIT et Slew rate  
 En fait, un transitoire de type échelon par exemple (a), est en pratique un signal de type rampe (b) caractérisé par une variation d'amplitude $\Delta V$ et un temps de montée $\Delta t$ (dynamique = $\frac{\Delta V}{\Delta t}$) :
 
