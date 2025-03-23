@@ -139,7 +139,8 @@ f'2 = 1000000 Hz
 
 Courbes de Bode de l'ampli non compensé et de l'ampli après compensation (en boucle ouverte et en boucle fermée) :
 
-![DHT vs DIT courbes de Bodes](https://github.com/user-attachments/assets/3f47d8aa-df91-44e6-ac5f-6446355007bb)
+
+![DHT vs DIT courbes de Bodes](https://github.com/user-attachments/assets/9d049a29-3166-4c7f-bc0f-8248b44c6591)
 
 
 La marge de phase de l'ampli non compensé est très faible :  18.2°. C'est l'oscillation assurée.
