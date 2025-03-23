@@ -174,7 +174,7 @@ s = tf('s');
 % un amplificateur d'entrée A1 de gain A qui se comporte comme un filtre passe bas d'ordre 1 de fréquence f1, 
 % suivi d'un étage de puissance A2 de gain 1 qui se comporte également comme un filtre passe bas d'ordre 1 de fréquence f2,
 % le tout bouclé par une contre-réaction beta.
-% On modifie f2 et f2 de façon à augmenter la marge de phase (compensation)
+% On modifie f1 et f2 de façon à augmenter la marge de phase (compensation) :
 % on diminue donc f1 qui devient f'1
 % et on augmente f2 qui devient f'2
 
