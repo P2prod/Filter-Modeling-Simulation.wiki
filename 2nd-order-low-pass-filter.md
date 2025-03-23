@@ -344,7 +344,7 @@ Low values of z (z<1) generates oscillations.
 
 The Python code to plot the curves:
 
-```
+```python
 #-------------------------------------------------------------------------------
 # Name:       2nd order low pass Filter Step - multipe z response plot
 # Created:     12/03/2025
