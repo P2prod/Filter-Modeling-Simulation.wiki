@@ -163,7 +163,7 @@ $\displaystyle  y(t)=\frac{e^{-\frac{t}{3}} \left( 3 \cos\left(\frac{\sqrt{3} \,
 
 Python code to plot the curves:
 
-```
+```python
 #-------------------------------------------------------------------------------
 # Name:       2nd order hi pass Filter Step - multipe z response plot
 # Created:     12/03/2025
