@@ -132,17 +132,88 @@ $\beta = 0.1$ : contre-réaction
 $1+A \cdot \beta = 101 = 40dB$ : taux de contre-réaction
 
 f1 = 1000 Hz 
-f2 = 10000 Hz 
+f2 = 100000 Hz 
 
 f'1 = 100 Hz
 f'2 = 1000000 Hz
 
 Courbes de Bode de l'ampli non compensé et de l'ampli après compensation (en boucle ouverte et en boucle fermée) :
 
-![image](https://github.com/user-attachments/assets/58765ae8-387d-4278-bfb4-d38bf86cbd4f)
+![](C:\Users\Pascal\Documents\GitHub files\DHT vs DIT courbes de Bode.png)
 
-La marge de phase de l'ampli non compensé est très faible :  6.3°. C'est l'oscillation assurée.
+La marge de phase de l'ampli non compensé est très faible :  18.2°. C'est l'oscillation assurée.
 
-La marge de phase de l'ampli compensé est : 84.4°. Stabilité parfaite (cf. sur la courbe).
+La marge de phase de l'ampli compensé est : 84.4°. Stabilité parfaite.
+
+### Code MATLAB pour obtenir les courbes de Bode
+```
+% Transfer function Bode plot
+% Etude ampli audio optimisation DHT vs DIT (compensation)
+% https://fr.mathworks.com/help/control/ref/dynamicsystem.bode.html
+% https://fr.mathworks.com/help/control/ref/dynamicsystem.margin.html
+% https://fr.mathworks.com/help/control/ug/compare-multiple-responses.html
+
+clc;
+clear all;
+close all;
+
+s = tf('s');
+
+% L'amplificateur est modélisé par :
+% un amplificateur d'entrée A1 de gain A qui se comporte comme un filtre passe bas d'ordre 1 de fréquence f1, 
+% suivi d'un étage de puissance A2 de gain 1 qui se comporte également comme un filtre passe bas d'ordre 1 de fréquence f2,
+% le tout bouclé par une contre-réaction beta.
+% On modifie f2 et f2 de façon à augmenter la marge de phase (compensation)
+% on diminue donc f1 qui devient f'1
+% et on augmente f2 qui devient f'2
+
+f1 = 1000 %Hz
+f2 = 100000 %Hz
+w1 = 2*pi*f1 % pulsation en rd/s
+w2=2*pi*f2   % pulsation en rd/s
+Tau1 = 1/w1  % constante de temps en s
+Tau2 = 1/w2  % constante de temps en s
+
+fprime1 = 100 %Hz
+fprime2 = 1000000 %Hz
+Tauprime1 = 1/(2*pi*fprime1)  % constante de temps en s
+Tauprime2 = 1/(2*pi*fprime2)  % constante de temps en s
+
+A = 1000 % gain de l'étage d'entrée de l'ampli
+beta = 0.1 % contre-réaction
+
+A1 = A/(Tau1*s+1); % étage différentiel d'entrée de gain A
+A2 = 1/(Tau2*s+1); % compensation en fréquence (circuit RC de gain unitaire)
+
+Aprime1 = A/(Tauprime1*s+1); % étage différentiel d'entrée de gain A
+Aprime2 = 1/(Tauprime2*s+1); % compensation en fréquence (circuit RC de gain unitaire)
+
+% to change between Hertz (Hz) and radians per second (rad/s) on the bode plot, use the following commands:
+options = bodeoptions;
+options.FreqUnits = 'Hz'; % or 'rad/second', 'rpm', etc.
+
+%figure(1)
+
+%bode(A1*A2,options),grid; % bode en boucle ouverte de A1*A2
+%bode(A1*A2/(1 + A1*A2*beta),options), grid; % bode en boucle fermée de A1*A2 par beta
+bode(A1*A2,'b--', A1*A2/(1 + A1*A2*beta),'r--', Aprime1*Aprime2, Aprime1*Aprime2/(1 + Aprime1*Aprime2*beta),options), grid
+legend('Ampli non compensé en boucle ouverte','Ampli non compensé en boucle fermée','Ampli compensé en b.o.', 'Ampli compensé en b.f.',Location="southwest")
 
 
+
+amp1 = A1*A2,A1*A2/(1 + A1*A2*beta)
+[Gm,Pm,Wcg,Wcp] = margin(amp1)
+fcg = Wcg/2*pi
+fcp = Wcp/2*pi
+disp(fcp)
+
+amp1compens = Aprime1*Aprime2,Aprime1*Aprime2/(1 + Aprime1*Aprime2*beta)
+[Gmcomp,Pmcomp,Wcgcomp,Wcpcomp] = margin(amp1compens)
+fcgcomp = Wcg/2*pi
+fcpcomp = Wcp/2*pi
+disp(fcpcomp)
+
+% nichols(amp1), grid
+
+% linearSystemAnalyzer(A1*A2), grid
+```
