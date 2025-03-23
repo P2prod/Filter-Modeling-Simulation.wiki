@@ -16,6 +16,7 @@ _Remark: z-filters are not covered._
 * [Recurrence equations approach](https://github.com/P2prod/Filter-Modelisation-Simulation/wiki/Recurrence-equations-approach)
 * [Simulation principles](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/Simulation-principles)
 * [Examples](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/Examples)
+* [Application to audio amplifier](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/DHT-vs-DIT)
  
 ## [Examples](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/Examples) are given with the following software tools :
 
