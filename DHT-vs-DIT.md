@@ -135,7 +135,7 @@ f1 = 1000 Hz
 f2 = 10000 Hz 
 
 f'1 = 100 Hz
-f'2 = 100000 Hz
+f'2 = 1000000 Hz
 
 Courbes de Bode de l'ampli non compensé et de l'ampli après compensation (en boucle ouverte et en boucle fermée) :
 
