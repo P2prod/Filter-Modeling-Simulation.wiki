@@ -148,7 +148,7 @@ La marge de phase de l'ampli non compensé est très faible :  18.2°. C'est l'o
 La marge de phase de l'ampli compensé est : 84.4°. Stabilité parfaite.
 
 ### Code MATLAB pour obtenir les courbes de Bode
-```
+```matlab
 % Transfer function Bode plot
 % Etude ampli audio optimisation DHT vs DIT (compensation)
 % https://fr.mathworks.com/help/control/ref/dynamicsystem.bode.html
