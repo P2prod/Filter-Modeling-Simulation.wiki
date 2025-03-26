@@ -12,7 +12,7 @@ The examples below, relating to the calculation and display of the step response
 # 1st example with control.matlab packages
 ```python
 #-------------------------------------------------------------------------------
-# Name:        Lead Lag Filter Step Response with seaborn and control.matlab
+# Name:        Lead Lag Filter Step Response with control.matlab
 # Created:     07/11/2024
 #-------------------------------------------------------------------------------
 import numpy as np
