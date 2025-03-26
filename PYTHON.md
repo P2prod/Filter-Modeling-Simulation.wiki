@@ -9,14 +9,13 @@ These packages are :
 You will also need to load packages such as numpy and matplot.lib.
 
 The examples below, relating to the calculation and display of the step response of advance-delay filters, illustrate all this.
-# 1st example with seaborn and control.matlab packages
+# 1st example with control.matlab packages
 ```python
 #-------------------------------------------------------------------------------
 # Name:        Lead Lag Filter Step Response with seaborn and control.matlab
 # Created:     07/11/2024
 #-------------------------------------------------------------------------------
 import numpy as np
-import seaborn as sns
 import matplotlib.pyplot as plt
 import control.matlab as control
 
