@@ -10,8 +10,8 @@ Its transfer function is reminded below:
 
 $\displaystyle \frac{Y(p)}{U(p)}=\frac{1+T_1·p}{1+T_2·p}$
 
-The associated ode is the following one:
-$\displaystyle y(t) + \tau_2 \cdot {dy(t) \over dt} + 1 = u(t) + \tau_1 \cdot {du(t) \over dt}$
+The associated ode is the following one :  
+$\displaystyle y(t) + \tau_2 \cdot {dy(t) \over dt} = u(t) + \tau_1 \cdot {du(t) \over dt}$
 
 * [EXCEL](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/EXCEL)
 * [MATHCAD](https://github.com/P2prod/Filter-Modeling-Simulation/wiki/MATHCAD)
