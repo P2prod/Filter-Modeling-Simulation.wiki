@@ -62,13 +62,13 @@ $$\displaystyle X' = \begin{bmatrix} -\frac{R}{L}.i(t) - \frac{v_c(t)}{L} + \fra
 
 By rearranging the equations of the matrix $X'$ as a function of $X$ and $U$, we obtain : 
  
-$$\displaystyle \boxed { X' = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 0\end{bmatrix}\begin{bmatrix} i(t) \\\ {v_c(t)} \end{bmatrix} + \begin{bmatrix} -\frac{1}{L} \\\ {0} \end{bmatrix}[U]}$$
+$$\displaystyle \boxed { X' = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 0\end{bmatrix}\begin{bmatrix} i(t) \\\ {v_c(t)} \end{bmatrix} + \begin{bmatrix} \frac{1}{L} \\\ {0} \end{bmatrix}[U]}$$
 
 where  
 
 $$\displaystyle A = \begin{bmatrix} -\frac{R}{L} &  - \frac{1}{L} \\\ {1 \over C} & 0\end{bmatrix}$$  
 $$\displaystyle X = \begin{bmatrix} i(t) \\\ {v_c(t)} \end{bmatrix}$$ 
-$$\displaystyle B = \begin{bmatrix} -\frac{1}{L} \\\ {0} \end{bmatrix}$$ 
+$$\displaystyle B = \begin{bmatrix} \frac{1}{L} \\\ {0} \end{bmatrix}$$ 
 $$\displaystyle u = [U]$$
 
 **Now let's consider ${\displaystyle Y}$:**
@@ -99,7 +99,7 @@ $$
 
 $$\displaystyle \boxed
 {
-B = \begin{bmatrix} -\frac{1}{L} \\\ {0} \end{bmatrix}
+B = \begin{bmatrix} \frac{1}{L} \\\ {0} \end{bmatrix}
 }
 $$
 
