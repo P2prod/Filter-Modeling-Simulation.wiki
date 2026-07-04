@@ -17,8 +17,6 @@ Among the software used for the examples, there are two families:
 
 There are others that I won't go into here.
 
-Some softwares ar capable to solve equations or systems of equation symbolically.
-
 Some software packages are capable of solving equations or systems of equations symbolically. Its is the case of MATLAB (with Syms module), PYTHON (with SymPy package), MAPLE (natively) MATHEMATICA (natively), MATHCAD (natively). With these software packages, it is possible to process filters of order 2 or higher directly, whereas with the others it is necessary to convert a filter of order 2, for example, into a system of two equations of order 1. 
 The symbolic results may differ when the filters processed are very complicated. I must emphasise that PYTHON with SymPy does very well. I'll give a few complex examples to illustrate this.
 
