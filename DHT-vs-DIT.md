@@ -95,7 +95,7 @@ Pour bien comprendre pourquoi, examinons la structure classique d'un amplificate
 
 ![structure ampli](https://github.com/user-attachments/assets/e673787e-f915-47e3-a16b-f8f97a1c5161)
 
-l'étage d'entrée est constitué d'une paire de transistors bipolaires T1, T2, qui transforme le $\Delta V$ qui n’est autre que $(Ve - \beta \cdot Vs)$, en $\Delta i$. Ce $\Delta i$ est ensuite envoyé à l’étage suivant via T3. La paire T1, T2 est polarisée par un courant Ip, généré par le générateur de courant G. Au passage on remarque la présence des résistances de contre-réaction R1 et R2 qui définissent $\beta$ ($\\beta = \dfrac{R_2}{R_1+R_2}$ ).
+l'étage d'entrée est constitué d'une paire de transistors bipolaires T1, T2, qui transforme le $\Delta V$ qui n’est autre que $(Ve - \beta \cdot Vs)$, en $\Delta i$. Ce $\Delta i$ est ensuite envoyé à l’étage suivant via T3. La paire T1, T2 est polarisée par un courant Ip, généré par le générateur de courant G. Au passage on remarque la présence des résistances de contre-réaction R1 et R2 qui définissent $\beta$ ($\beta = \dfrac{R_2}{R_1+R_2}$ ).
 
 Le transistor T3 associé au condensateur C va permettre de filtrer et donc de stabiliser l'amplificateur. Cette opération est essentielle dans la conception d’un amplificateur. C agit de la façon suivante : aux basses fréquences, le condensateur est vu comme un circuit ouvert, et le signal $\Delta i$ passe tout entier dans la base de T3 pour y être amplifié (j’appelle $\Delta i$, i dans la suite). Au contraire, aux fréquences élevées, le condensateur est vu comme un court-circuit et le transistor est shunté : les fréquences élevées ne sont pas amplifiées, la stabilité est assurée. Mis en équation cela donne aux bornes du condensateur C :
 
