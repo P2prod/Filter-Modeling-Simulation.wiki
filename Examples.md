@@ -100,9 +100,9 @@ In concrete terms, we apply this function to u(t) in the following ode:
 
 $𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=T^{2} \cdotp \cfrac{d^{2}u( t)}{dt^{2}}$
 
-$𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=T^{2} \cdotp \cfrac{d^{2}flc( t)}{dt^{2}}$
+$𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=T^{2} \cdotp \cfrac{dflc( t)}{dt}$
 
-$𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=T^{2} \cdotp \cfrac{d^{2}\frac{\epsilon}{t^2+{\epsilon}^2}}{dt^{2}}$
+$𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=T^{2} \cdotp \cfrac{d\frac{\epsilon}{t^2+{\epsilon}^2}}{dt}$
 
 $𝛵^{2}·\frac{d^{2}y(t)}{dt^{2}}+2·z·𝛵·\frac{dy(t)}{dt}+y(t)=-T^{2} \cdotp \cfrac{2 \cdotp \epsilon \cdotp t}{({t^2+{\epsilon}^2})^{2}}$
 
