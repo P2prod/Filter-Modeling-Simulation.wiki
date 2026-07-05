@@ -50,7 +50,7 @@ end
 plot(y);
 ```
 
-# 4th example with state space approach
+# 3rd example with state space approach
 ```matlab
 % Lead-lag filter state space model 
 
