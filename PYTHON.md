@@ -56,7 +56,7 @@ s = ct.tf('s')
 H  = (T1*s + 1)/(T2*s + 1) # Creation of the transfer function
 t, y = ct.step_response(H) # computation of the step response and store in yout
 
-plt(t,y)
+plt.plot(t,y)
 plt.grid()
 plt.show()
 ```
@@ -86,7 +86,7 @@ plt.show()
 # 4th example with SciPy package
 ```python
 
-```#-------------------------------------------------------------------------------
+#-------------------------------------------------------------------------------
 # Name:        Lead Lag Filter Step response with SciPy
 # Created:     07/11/2024
 #-------------------------------------------------------------------------------
@@ -109,6 +109,7 @@ plt.ylabel('Amplitude')
 plt.title('Step response for Lead Lag Filter')
 plt.grid()
 plt.show()
+```
 
 # 5th example with State space Model approach
 ```python
@@ -151,7 +152,7 @@ plt.xlabel('time')
 plt.ylabel('y(t)')
 plt.show()
 ```
-# 5th example with State space Model approach with SymPy dsolve
+# 6th example with State space Model approach with SymPy dsolve
 ```python
 #-------------------------------------------------------------------------------
 # Name:        Solving symbolically Lead lag Filter with sympy dsolve
@@ -165,7 +166,7 @@ plt.show()
 # y = x (1 -T1/T2) + u (T1/T2) where y is the filter output
 
 import sympy as sp
-from sympy import * #Function, dsolve, Derivative, checkodesol
+from sympy import * #Function, dsolve, Derivative, checkodesol, Eq
 from sympy.abc import t
 
 T1 = 10
@@ -173,14 +174,15 @@ T2 = 5
 u = 1 # unit step
 x = Function('x') # Defines x for dsolve below
 # Solve the ODE
-result = dsolve
+eq = Eq(x(t).diff(t), (u - x(t)) / T2)
+result = dsolve(eq, x(t), ics={x(0): 0})
 
 print(result)
 print(result.rhs) # Get the Right Hand Side of the result
 # Plot x(t)
 plot(result.rhs,(t,0,40),title="x(t) curve") # SymPy's plot instruction replaces matplotlib plt.
 
-# Get y plot and values 
+# Get y plot and values
 y = result.rhs*(1 - (T1/T2)) + u*(T1/T2)
 print(y) # Get the numerical values
 plot(y,(t,0,40),title="Lead Lag Filter Step Response (solved with SymPy dsolve)")
