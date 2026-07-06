@@ -20,11 +20,19 @@ I'll give a few examples below.
 
 **The theory**
 
-$\displaystyle y(t)= \ - z \cdot e^{-\frac{t \cdot z}{T}} \cdot \frac{\sin{\left( \frac{t \sqrt{1 - z^2}}{T} \right)}}{\sqrt{1 - z^2}} + 1 - e^{-\frac{t \cdot z}{T}} \cdot \cos{\left( \frac{t \sqrt{1 - z} \cdot \sqrt{z + 1}}{T} \right)}$
+$\displaystyle y(t) = 1 - e^{-\frac{z}{T}t}\left[\cosh\left(\frac{t}{T}\sqrt{z^2-1}\right) + \frac{z}{\sqrt{z^2-1}}\sinh\left(\frac{t}{T}\sqrt{z^2-1}\right)\right]$
 
 Simplification with z = 0.5 and T = 1.5 s :
 
 $\displaystyle y(t) = 1.0 - 0.577 \cdot e^{-0.333 \cdot t} \cdot \sin{\left( 0.577 \cdot t \right)} - 1.0 \cdot e^{-0.333 \cdot t} \cdot \cos{\left( 0.577 \cdot t \right)}$
+
+Warning! For z = 1, the formula is : 
+
+$\displaystyle y(t) = 1 - e^{-\frac{t}{T}}\left(1+\frac{t}{T}\right)$
+
+$z$ : damping factor
+
+$T$ : time constant ($T = 1/\omega$)
 
 This function was obtained by inverse Laplace transformation. A lot of softwares are capable to do that (Python with SymPy, Matlab, Mathematica for example). The plot for T = 1.5s and z = 0.5 is given below:
 
