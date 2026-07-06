@@ -39,7 +39,6 @@ When a unit step is applied to the filter input, the output is a function whose 
 
 $\boxed{\displaystyle y(t) = e^{-\frac{z}{T}t}\left[\cosh\left(\frac{t}{T}\sqrt{z^2-1}\right) - \frac{z}{\sqrt{z^2-1}}\sinh\left(\frac{t}{T}\sqrt{z^2-1}\right)\right]}$
 
-
 Warning! For z = 1, the formula is :
 
 $\displaystyle y(t) = e^{-\frac{z}{T}t} (1 - \frac{t}{T})$
