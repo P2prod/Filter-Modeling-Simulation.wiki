@@ -37,7 +37,9 @@ When a unit step is applied to the filter input, the output is a function whose 
 
 **Unit step response characteristic function of a second-order high-pass filter:**
 
-$\displaystyle y(t)=-\frac{ \left(- T \cosh{\left(t \sqrt{-1 + \frac{z^{2}}{T^{2}}} \right)} + z \sinh{\left(t \sqrt{-1 + \frac{z^{2}}{T^{2}}} \right)}\right) e^{- \frac{t \cdot z}{T}}}{\sqrt{z^{2} - 1}}$
+$$
+y(t) = e^{-\frac{z}{T}t}\left[\cosh\left(\frac{t}{T}\sqrt{z^2-1}\right) - \frac{z}{\sqrt{z^2-1}}\sinh\left(\frac{t}{T}\sqrt{z^2-1}\right)\right]
+$$
 
 
 
